@@ -1,0 +1,131 @@
+// Generated for: spectre
+// Generated on: Nov 24 16:16:29 2026
+// Design library name: erfc
+// Design cell name: erfc_test
+// Design view name: schematic
+simulator lang=spectre
+include "ade_e.scs"
+global 0
+include "/home/vlsi/sky130_release_0.1.0/models/sky130.lib.spice" section=fs
+
+// Library name: erfc
+// Cell name: erfc
+// View name: schematic
+subckt erfc gnd i1l i1r i2l i2r i3 i4 vcn vcp vdd vin\+ vin\- vout
+    NM21 (net9 net54 gnd gnd) nfet_01v8 w=(18.75u) l=500n as=3.79687p \
+        ad=2.625p ps=28.53u pd=19.03u m=(1)*(4)
+    NM19 (net7 net2 gnd gnd) nfet_01v8 w=(5u) l=500n as=1.325p ad=1.325p \
+        ps=10.53u pd=10.53u m=(1)*(1)
+    NM18 (net4 vcp i3 gnd) nfet_01v8 w=(10u) l=500n as=2.65p ad=2.65p \
+        ps=20.53u pd=20.53u m=(1)*(1)
+    NM17 (net2 net2 gnd gnd) nfet_01v8 w=(5u) l=500n as=1.325p ad=1.325p \
+        ps=10.53u pd=10.53u m=(1)*(1)
+    NM16 (net11 net6 i3 gnd) nfet_01v8 w=(10u) l=500n as=2.65p ad=2.65p \
+        ps=20.53u pd=20.53u m=(1)*(1)
+    NM15 (net5 net26 gnd gnd) nfet_01v8 w=(18.75u) l=500n as=3.79687p \
+        ad=2.625p ps=28.53u pd=19.03u m=(1)*(4)
+    NM14 (vout net2 net5 gnd) nfet_01v8 w=(50u) l=500n as=13.25p ad=7p \
+        ps=100.53u pd=50.28u m=(1)*(2)
+    NM13 (net49 net54 gnd gnd) nfet_01v8 w=(20u) l=500n as=5.3p ad=5.3p \
+        ps=40.53u pd=40.53u m=(1)*(1)
+    NM12 (net26 vcn net49 gnd) nfet_01v8 w=(16u) l=500n as=4.24p ad=2.24p \
+        ps=32.53u pd=16.28u m=(1)*(2)
+    NM11 (net1 z gnd gnd) nfet_01v8 w=(15u) l=500n as=3.975p ad=2.1p \
+        ps=30.53u pd=15.28u m=(1)*(2)
+    NM22 (net54 vcn net36 gnd) nfet_01v8 w=(16u) l=500n as=4.24p ad=2.24p \
+        ps=32.53u pd=16.28u m=(1)*(2)
+    NM8 (net36 z gnd gnd) nfet_01v8 w=(15u) l=500n as=3.975p ad=2.1p \
+        ps=30.53u pd=15.28u m=(1)*(2)
+    NM7 (net54 vcn net28 gnd) nfet_01v8 w=(16u) l=500n as=4.24p ad=2.24p \
+        ps=32.53u pd=16.28u m=(1)*(2)
+    NM6 (net28 net26 gnd gnd) nfet_01v8 w=(20u) l=500n as=5.3p ad=5.3p \
+        ps=40.53u pd=40.53u m=(1)*(1)
+    NM2 (net12 net8 net9 gnd) nfet_01v8 w=(25u) l=500n as=6.625p ad=3.5p \
+        ps=50.53u pd=25.28u m=(1)*(2)
+    NM0 (net26 vcn net1 gnd) nfet_01v8 w=(16u) l=500n as=4.24p ad=2.24p \
+        ps=32.53u pd=16.28u m=(1)*(2)
+    PM27 (net7 vcn i4 vdd) pfet_01v8 w=(10u) l=500n as=2.65p ad=2.65p \
+        ps=20.53u pd=20.53u m=(1)*(1)
+    PM26 (net4 net11 vdd vdd) pfet_01v8 w=(10u) l=500n as=2.65p ad=2.65p \
+        ps=20.53u pd=20.53u m=(1)*(1)
+    PM25 (net2 net5 i4 vdd) pfet_01v8 w=(10u) l=500n as=2.65p ad=2.65p \
+        ps=20.53u pd=20.53u m=(1)*(1)
+    PM24 (net11 net11 vdd vdd) pfet_01v8 w=(10u) l=500n as=2.65p ad=2.65p \
+        ps=20.53u pd=20.53u m=(1)*(1)
+    PM14 (net21 vcn vcp vdd) pfet_01v8 w=(3u) l=1u as=795f ad=795f \
+        ps=6.53u pd=6.53u m=(1)*(1)
+    PM19 (gnd i1l i2l vdd) pfet_01v8 w=(1u) l=15u as=265f ad=265f ps=2.53u \
+        pd=2.53u m=(1)*(1)
+    PM18 (i1r vin\- net69 vdd) pfet_01v8 w=(20u) l=500n as=5.3p ad=2.8p \
+        ps=40.53u pd=20.28u m=(1)*(2)
+    PM17 (net69 i2r vdd vdd) pfet_01v8 w=(20u) l=500n as=5.3p ad=2.8p \
+        ps=40.53u pd=20.28u m=(1)*(2)
+    PM20 (net54 vin\- net16 vdd) pfet_01v8 w=(20u) l=500n as=5.3p ad=2.8p \
+        ps=40.53u pd=20.28u m=(1)*(2)
+    PM21 (net5 vin\- net16 vdd) pfet_01v8 w=(20u) l=500n as=5.3p ad=2.8p \
+        ps=40.53u pd=20.28u m=(1)*(2)
+    PM23 (net12 net21 net100 vdd) pfet_01v8 w=(15u) l=500n as=3.975p \
+        ad=2.1p ps=30.53u pd=15.28u m=(1)*(2)
+    PM22 (net100 net12 vdd vdd) pfet_01v8 w=(30u) l=500n as=7.95p ad=4.2p \
+        ps=60.53u pd=30.28u m=(1)*(2)
+    PM6 (net26 vin\+ net69 vdd) pfet_01v8 w=(20u) l=500n as=5.3p ad=2.8p \
+        ps=40.53u pd=20.28u m=(1)*(2)
+    PM5 (net9 vin\+ net69 vdd) pfet_01v8 w=(20u) l=500n as=5.3p ad=2.8p \
+        ps=40.53u pd=20.28u m=(1)*(2)
+    PM4 (gnd i1r i2r vdd) pfet_01v8 w=(1u) l=15u as=265f ad=265f ps=2.53u \
+        pd=2.53u m=(1)*(1)
+    PM3 (net6 net12 vdd vdd) pfet_01v8 w=(30u) l=500n as=7.95p ad=4.2p \
+        ps=60.53u pd=30.28u m=(1)*(2)
+    PM2 (vout net11 net6 vdd) pfet_01v8 w=(30u) l=500n as=7.95p ad=4.2p \
+        ps=60.53u pd=30.28u m=(1)*(2)
+    PM1 (net16 i2l vdd vdd) pfet_01v8 w=(20u) l=500n as=5.3p ad=2.8p \
+        ps=40.53u pd=20.28u m=(1)*(2)
+    PM0 (i1l vin\+ net16 vdd) pfet_01v8 w=(20u) l=500n as=5.3p ad=2.8p \
+        ps=40.53u pd=20.28u m=(1)*(2)
+    PM15 (net3 z vcn vdd) pfet_01v8 w=(3u) l=1u as=795f ad=795f ps=6.53u \
+        pd=6.53u m=(1)*(1)
+    PM16 (net8 z vcn vdd) pfet_01v8 w=(3u) l=1u as=795f ad=795f ps=6.53u \
+        pd=6.53u m=(1)*(1)
+    C5 (net12 net21) cap_mim_m3_1 l=6.9u w=6.95u m=1
+    C3 (net8 net54) cap_mim_m3_1 l=6.9u w=6.95u m=1
+    C4 (net3 net26) cap_mim_m3_1 l=6.9u w=6.95u m=1
+    R4 (net26 z gnd) res_xhigh_po_0p69 r=62.0504K l=19.7u w=690n
+    R2 (z net54 gnd) res_xhigh_po_0p69 r=62.0504K l=19.7u w=690n
+ends erfc
+// End of subcircuit definition.
+
+// Library name: erfc
+// Cell name: erfc_test
+// View name: schematic
+I32 (0 net20 net19 net1 net18 net17 net16 net15 net14 net4 net13 net3 \
+        vout) erfc
+V13 (net4 0) vsource dc=1.8 type=dc
+V10 (net8 0) vsource dc=800.0m mag=0 type=dc
+V11 (net14 0) vsource dc=1.35 type=dc
+V12 (net15 0) vsource dc=850.00m type=dc
+V9 (net13 0) vsource dc=800.0m mag=1 type=dc
+C4 (net8 net3) capacitor c=1T
+C0 (vout 0) capacitor c=70p
+I40 (net4 net1) isource dc=200.0n type=dc
+I39 (net20 0) isource dc=1u type=dc
+I38 (net19 0) isource dc=1u type=dc
+I33 (net4 net16) isource dc=1.5u type=dc
+I35 (net4 net18) isource dc=200.0n type=dc
+I34 (net17 0) isource dc=1.5u type=dc
+L0 (net3 vout) inductor l=1T
+include "/tmp/alt_pvt.scs"
+simulatorOptions options psfversion="1.4.0" temp=27.0 tnom=27 scalem=1.0 \
+    scale=1.0 gmin=1e-12 rforce=1 maxnotes=5 maxwarns=5 digits=5 cols=80 \
+    pivrel=1e-3 \
+    sensfile="../../../../../sky130_release_0.1.0/sim_pre_pvt/psf/sens.output" \
+    checklimitdest=psf 
+ac ac start=1m stop=1G dec=20 annotate=status 
+dcOp dc write="spectre.dc" maxiters=150 maxsteps=10000 annotate=status
+dcOpInfo info what=oppoint where=rawfile
+modelParameter info what=models where=rawfile
+element info what=inst where=rawfile
+outputParameter info what=output where=rawfile
+designParamVals info what=parameters where=rawfile
+primitives info what=primitives where=rawfile
+subckts info what=subckts where=rawfile
+saveOptions options save=allpub

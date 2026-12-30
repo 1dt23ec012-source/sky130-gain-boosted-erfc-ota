@@ -1,0 +1,1242 @@
+CV: "erfc" / "erfc" / "layout"
+BBOX: ((0.78 0.67) (216.76 132.935))
+DBUPERUU: 1000.0
+
+=== PINS ===
+TERM "vdd" dir="input"
+  PIN "vdd" "met1":"drawing" obj="rect" bBox=((0.78 130.435) (216.76 132.935))
+TERM "gnd" dir="input"
+  PIN "gnd" "met1":"drawing" obj="rect" bBox=((1.02 0.67) (209.945 3.17))
+TERM "vin-" dir="input"
+  PIN "vin-" "met1":"drawing" obj="rect" bBox=((5.0 13.895) (7.5 16.395))
+TERM "vin+" dir="input"
+  PIN "vin+" "met1":"drawing" obj="rect" bBox=((5.0 21.465) (7.5 23.965))
+TERM "vcp" dir="input"
+  PIN "vcp" "met1":"drawing" obj="rect" bBox=((5.0 29.4) (7.5 31.9))
+TERM "vcn" dir="input"
+  PIN "vcn" "met1":"drawing" obj="rect" bBox=((3.145 34.0) (5.645 36.5))
+  PIN "vcn" "met1":"label" obj="label" bBox=((3.799 35.044) (4.991 35.447))
+TERM "vout" dir="output"
+  PIN "vout" "met1":"drawing" obj="rect" bBox=((204.89 45.0) (207.39 47.5))
+TERM "i1" dir="input"
+  PIN "i1" "met1":"drawing" obj="rect" bBox=((5.0 80.095) (7.5 82.595))
+TERM "i2" dir="input"
+  PIN "i2" "met1":"drawing" obj="rect" bBox=((5.0 95.095) (7.5 97.595))
+TERM "i3" dir="input"
+  PIN "i3" "met1":"drawing" obj="rect" bBox=((5.0 104.49) (7.5 106.99))
+TERM "i4" dir="input"
+  PIN "i4" "met1":"drawing" obj="rect" bBox=((5.0 112.3) (7.5 114.8))
+
+=== INSTANCES (40) ===
+INST "NM12" cell="sky130_fd_pr_main"/"nfet_01v8" xy=(136.085 15.15) orient="R0" bBox=((135.68 15.0) (137.77 31.3))
+  PROPS: simM="2" ps="32.53u" pd="16.28u" as="4.24p" ad="2.24p" simW="16u" w="32u" l="500n" fingers=2.0 tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="16u"
+  ITERM "S" -> "net49"
+  ITERM "S_source_2" -> "net49"
+  ITERM "G" -> "vcn"
+  ITERM "G_gate_2" -> "vcn"
+  ITERM "B" -> "gnd"
+  ITERM "D" -> "y"
+INST "NM22" cell="sky130_fd_pr_main"/"nfet_01v8" xy=(130.995 15.15) orient="R0" bBox=((130.59 15.0) (132.68 31.3))
+  PROPS: simM="2" ps="32.53u" pd="16.28u" as="4.24p" ad="2.24p" simW="16u" w="32u" l="500n" fingers=2.0 tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="16u"
+  ITERM "S" -> "net36"
+  ITERM "S_source_2" -> "net36"
+  ITERM "G" -> "vcn"
+  ITERM "G_gate_2" -> "vcn"
+  ITERM "B" -> "gnd"
+  ITERM "D" -> "x"
+INST "NM7" cell="sky130_fd_pr_main"/"nfet_01v8" xy=(125.905 15.15) orient="R0" bBox=((125.5 15.0) (127.59 31.3))
+  PROPS: simM="2" ps="32.53u" pd="16.28u" as="4.24p" ad="2.24p" simW="16u" w="32u" l="500n" fingers=2.0 tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="16u"
+  ITERM "S" -> "net28"
+  ITERM "S_source_2" -> "net28"
+  ITERM "G" -> "vcn"
+  ITERM "G_gate_2" -> "vcn"
+  ITERM "B" -> "gnd"
+  ITERM "D" -> "x"
+INST "NM0" cell="sky130_fd_pr_main"/"nfet_01v8" xy=(120.815 15.15) orient="R0" bBox=((120.41 15.0) (122.5 31.3))
+  PROPS: simM="2" ps="32.53u" pd="16.28u" as="4.24p" ad="2.24p" simW="16u" w="32u" l="500n" fingers=2.0 tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="16u"
+  ITERM "S" -> "net1"
+  ITERM "S_source_2" -> "net1"
+  ITERM "G" -> "vcn"
+  ITERM "G_gate_2" -> "vcn"
+  ITERM "B" -> "gnd"
+  ITERM "D" -> "y"
+INST "PM16" cell="sky130_fd_pr_main"/"pfet_01v8" xy=(162.575 96.125) orient="R0" bBox=((162.13 95.945) (164.02 99.305))
+  PROPS: w="3u" simM="1" ps="6.53u" pd="6.53u" as="795f" ad="795f" simW="3u" l="1u" tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="3u"
+  ITERM "S" -> "vcn"
+  ITERM "G" -> "z"
+  ITERM "B" -> "vdd"
+  ITERM "D" -> "net8"
+INST "PM14" cell="sky130_fd_pr_main"/"pfet_01v8" xy=(172.355 96.125) orient="R0" bBox=((171.91 95.945) (173.8 99.305))
+  PROPS: simM="1" ps="6.53u" pd="6.53u" as="795f" ad="795f" simW="3u" w="3u" l="1u" tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="3u"
+  ITERM "S" -> "vcp"
+  ITERM "G" -> "vcn"
+  ITERM "B" -> "vdd"
+  ITERM "D" -> "net21"
+INST "PM15" cell="sky130_fd_pr_main"/"pfet_01v8" xy=(167.465 96.125) orient="R0" bBox=((167.02 95.945) (168.91 99.305))
+  PROPS: simM="1" ps="6.53u" pd="6.53u" as="795f" ad="795f" simW="3u" w="3u" l="1u" tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="3u"
+  ITERM "S" -> "vcn"
+  ITERM "G" -> "z"
+  ITERM "B" -> "vdd"
+  ITERM "D" -> "net3"
+INST "NM2" cell="sky130_fd_pr_main"/"nfet_01v8" xy=(115.725 15.15) orient="R0" bBox=((115.32 15.0) (117.41 40.3))
+  PROPS: simM="2" ps="50.53u" pd="25.28u" as="6.625p" ad="3.5p" simW="25u" w="50u" l="500n" fingers=2.0 tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="25u"
+  ITERM "S" -> "net9"
+  ITERM "S_source_2" -> "net9"
+  ITERM "G" -> "net8"
+  ITERM "G_gate_2" -> "net8"
+  ITERM "B" -> "gnd"
+  ITERM "D" -> "net12"
+INST "NM13" cell="sky130_fd_pr_main"/"nfet_01v8" xy=(111.415 15.15) orient="R0" bBox=((111.01 15.0) (112.32 35.3))
+  PROPS: w="20u" simM="1" ps="40.53u" pd="40.53u" as="5.3p" ad="5.3p" simW="20u" l="500n" tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="20u"
+  ITERM "S" -> "gnd"
+  ITERM "G" -> "x"
+  ITERM "B" -> "gnd"
+  ITERM "D" -> "net49"
+INST "NM6" cell="sky130_fd_pr_main"/"nfet_01v8" xy=(107.105 15.15) orient="R0" bBox=((106.7 15.0) (108.01 35.3))
+  PROPS: simM="1" ps="40.53u" pd="40.53u" as="5.3p" ad="5.3p" simW="20u" w="20u" l="500n" tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="20u"
+  ITERM "S" -> "gnd"
+  ITERM "G" -> "y"
+  ITERM "B" -> "gnd"
+  ITERM "D" -> "net28"
+INST "NM11" cell="sky130_fd_pr_main"/"nfet_01v8" xy=(102.015 15.15) orient="R0" bBox=((101.61 15.0) (103.7 30.3))
+  PROPS: simM="2" ps="30.53u" pd="15.28u" as="3.975p" ad="2.1p" simW="15u" w="30u" l="500n" fingers=2.0 tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="15u"
+  ITERM "S" -> "gnd"
+  ITERM "S_source_2" -> "gnd"
+  ITERM "G" -> "z"
+  ITERM "G_gate_2" -> "z"
+  ITERM "B" -> "gnd"
+  ITERM "D" -> "net1"
+INST "NM8" cell="sky130_fd_pr_main"/"nfet_01v8" xy=(96.925 15.15) orient="R0" bBox=((96.52 15.0) (98.61 30.3))
+  PROPS: simM="2" ps="30.53u" pd="15.28u" as="3.975p" ad="2.1p" simW="15u" w="30u" l="500n" fingers=2.0 tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="15u"
+  ITERM "S" -> "gnd"
+  ITERM "S_source_2" -> "gnd"
+  ITERM "G" -> "z"
+  ITERM "G_gate_2" -> "z"
+  ITERM "B" -> "gnd"
+  ITERM "D" -> "net36"
+INST "NM14" cell="sky130_fd_pr_main"/"nfet_01v8" xy=(91.835 15.15) orient="R0" bBox=((91.43 15.0) (93.52 65.3))
+  PROPS: ad="7p" simW="50u" w="100u" simM="2" ps="100.53u" pd="50.28u" as="13.25p" l="500n" fingers=2.0 tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="50u"
+  ITERM "S" -> "net5"
+  ITERM "S_source_2" -> "net5"
+  ITERM "G" -> "net2"
+  ITERM "G_gate_2" -> "net2"
+  ITERM "B" -> "gnd"
+  ITERM "D" -> "vout"
+INST "NM21" cell="sky130_fd_pr_main"/"nfet_01v8" xy=(85.185 15.15) orient="R0" bBox=((84.78 15.0) (88.43 34.05))
+  PROPS: simW="18.75u" w="75u" simM="4" ps="28.53u" pd="19.03u" as="3.79687p" ad="2.625p" l="500n" fingers=4.0 tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="18.75u"
+  ITERM "S" -> "gnd"
+  ITERM "S_source_2" -> "gnd"
+  ITERM "S_source_4" -> "gnd"
+  ITERM "G" -> "x"
+  ITERM "G_gate_4" -> "x"
+  ITERM "G_gate_3" -> "x"
+  ITERM "G_gate_2" -> "x"
+  ITERM "B" -> "gnd"
+  ITERM "D" -> "net9"
+  ITERM "D_drain_3" -> "net9"
+INST "NM15" cell="sky130_fd_pr_main"/"nfet_01v8" xy=(78.535 15.15) orient="R0" bBox=((78.13 15.0) (81.78 34.05))
+  PROPS: simW="18.75u" w="75u" simM="4" ps="28.53u" pd="19.03u" as="3.79687p" ad="2.625p" l="500n" fingers=4.0 tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="18.75u"
+  ITERM "S" -> "gnd"
+  ITERM "S_source_2" -> "gnd"
+  ITERM "S_source_4" -> "gnd"
+  ITERM "G" -> "y"
+  ITERM "G_gate_4" -> "y"
+  ITERM "G_gate_3" -> "y"
+  ITERM "G_gate_2" -> "y"
+  ITERM "B" -> "gnd"
+  ITERM "D" -> "net5"
+  ITERM "D_drain_3" -> "net5"
+INST "PM18" cell="sky130_fd_pr_main"/"pfet_01v8" xy=(157.405 96.125) orient="R0" bBox=((156.96 95.945) (159.13 116.305))
+  PROPS: simM="2" ps="40.53u" pd="20.28u" as="5.3p" ad="2.8p" simW="20u" w="40u" l="500n" fingers=2.0 tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="20u"
+  ITERM "S" -> "net69"
+  ITERM "S_source_2" -> "net69"
+  ITERM "G" -> "vin-"
+  ITERM "G_gate_2" -> "vin-"
+  ITERM "B" -> "vdd"
+  ITERM "D" -> "i1"
+INST "PM17" cell="sky130_fd_pr_main"/"pfet_01v8" xy=(152.235 96.125) orient="R0" bBox=((151.79 95.945) (153.96 116.305))
+  PROPS: simM="2" ps="40.53u" pd="20.28u" as="5.3p" ad="2.8p" simW="20u" w="40u" l="500n" fingers=2.0 tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="20u"
+  ITERM "S" -> "vdd"
+  ITERM "S_source_2" -> "vdd"
+  ITERM "G" -> "i2"
+  ITERM "G_gate_2" -> "i2"
+  ITERM "B" -> "vdd"
+  ITERM "D" -> "net69"
+INST "PM20" cell="sky130_fd_pr_main"/"pfet_01v8" xy=(147.065 96.125) orient="R0" bBox=((146.62 95.945) (148.79 116.305))
+  PROPS: simM="2" ps="40.53u" pd="20.28u" as="5.3p" ad="2.8p" simW="20u" w="40u" l="500n" fingers=2.0 tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="20u"
+  ITERM "S" -> "net16"
+  ITERM "S_source_2" -> "net16"
+  ITERM "G" -> "vin-"
+  ITERM "G_gate_2" -> "vin-"
+  ITERM "B" -> "vdd"
+  ITERM "D" -> "x"
+INST "PM21" cell="sky130_fd_pr_main"/"pfet_01v8" xy=(141.895 96.125) orient="R0" bBox=((141.45 95.945) (143.62 116.305))
+  PROPS: simM="2" ps="40.53u" pd="20.28u" as="5.3p" ad="2.8p" simW="20u" w="40u" l="500n" fingers=2.0 tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="20u"
+  ITERM "S" -> "net16"
+  ITERM "S_source_2" -> "net16"
+  ITERM "G" -> "vin-"
+  ITERM "G_gate_2" -> "vin-"
+  ITERM "B" -> "vdd"
+  ITERM "D" -> "net5"
+INST "PM6" cell="sky130_fd_pr_main"/"pfet_01v8" xy=(136.725 96.125) orient="R0" bBox=((136.28 95.945) (138.45 116.305))
+  PROPS: w="40u" simM="2" ps="40.53u" pd="20.28u" as="5.3p" ad="2.8p" simW="20u" l="500n" fingers=2.0 tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="20u"
+  ITERM "S" -> "net69"
+  ITERM "S_source_2" -> "net69"
+  ITERM "G" -> "vin+"
+  ITERM "G_gate_2" -> "vin+"
+  ITERM "B" -> "vdd"
+  ITERM "D" -> "y"
+INST "PM5" cell="sky130_fd_pr_main"/"pfet_01v8" xy=(131.555 96.125) orient="R0" bBox=((131.11 95.945) (133.28 116.305))
+  PROPS: w="40u" simM="2" ps="40.53u" pd="20.28u" as="5.3p" ad="2.8p" simW="20u" l="500n" fingers=2.0 tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="20u"
+  ITERM "S" -> "net69"
+  ITERM "S_source_2" -> "net69"
+  ITERM "G" -> "vin+"
+  ITERM "G_gate_2" -> "vin+"
+  ITERM "B" -> "vdd"
+  ITERM "D" -> "net9"
+INST "PM1" cell="sky130_fd_pr_main"/"pfet_01v8" xy=(126.385 96.125) orient="R0" bBox=((125.94 95.945) (128.11 116.305))
+  PROPS: simM="2" ps="40.53u" pd="20.28u" as="5.3p" ad="2.8p" simW="20u" w="40u" l="500n" fingers=2.0 tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="20u"
+  ITERM "S" -> "vdd"
+  ITERM "S_source_2" -> "vdd"
+  ITERM "G" -> "i2"
+  ITERM "G_gate_2" -> "i2"
+  ITERM "B" -> "vdd"
+  ITERM "D" -> "net16"
+INST "PM0" cell="sky130_fd_pr_main"/"pfet_01v8" xy=(121.215 96.125) orient="R0" bBox=((120.77 95.945) (122.94 116.305))
+  PROPS: simM="2" ps="40.53u" pd="20.28u" as="5.3p" ad="2.8p" simW="20u" w="40u" l="500n" fingers=2.0 tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="20u"
+  ITERM "S" -> "net16"
+  ITERM "S_source_2" -> "net16"
+  ITERM "G" -> "vin+"
+  ITERM "G_gate_2" -> "vin+"
+  ITERM "B" -> "vdd"
+  ITERM "D" -> "i1"
+INST "PM22" cell="sky130_fd_pr_main"/"pfet_01v8" xy=(116.045 96.125) orient="R0" bBox=((115.6 95.945) (117.77 126.305))
+  PROPS: simM="2" ps="60.53u" pd="30.28u" as="7.95p" ad="4.2p" simW="30u" w="60u" l="500n" fingers=2.0 tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="30u"
+  ITERM "S" -> "vdd"
+  ITERM "S_source_2" -> "vdd"
+  ITERM "G" -> "net12"
+  ITERM "G_gate_2" -> "net12"
+  ITERM "B" -> "vdd"
+  ITERM "D" -> "net100"
+INST "PM3" cell="sky130_fd_pr_main"/"pfet_01v8" xy=(110.875 96.125) orient="R0" bBox=((110.43 95.945) (112.6 126.305))
+  PROPS: simM="2" ps="60.53u" pd="30.28u" as="7.95p" ad="4.2p" simW="30u" w="60u" l="500n" fingers=2.0 tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="30u"
+  ITERM "S" -> "vdd"
+  ITERM "S_source_2" -> "vdd"
+  ITERM "G" -> "net12"
+  ITERM "G_gate_2" -> "net12"
+  ITERM "B" -> "vdd"
+  ITERM "D" -> "net6"
+INST "PM2" cell="sky130_fd_pr_main"/"pfet_01v8" xy=(105.98 96.065) orient="R0" bBox=((105.535 95.885) (107.705 126.245))
+  PROPS: simM="2" ps="60.53u" pd="30.28u" as="7.95p" ad="4.2p" simW="30u" w="60u" l="500n" fingers=2.0 tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="30u"
+  ITERM "S" -> "net6"
+  ITERM "S_source_2" -> "net6"
+  ITERM "G" -> "net11"
+  ITERM "G_gate_2" -> "net11"
+  ITERM "B" -> "vdd"
+  ITERM "D" -> "vout"
+INST "PM19" cell="sky130_fd_pr_main"/"pfet_01v8" xy=(86.815 96.125) orient="R0" bBox=((86.37 95.945) (102.26 97.305))
+  PROPS: simM="1" ps="2.53u" pd="2.53u" as="265f" ad="265f" simW="1u" w="1u" l="15u" tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="1u"
+  ITERM "S" -> "i2"
+  ITERM "G" -> "i1"
+  ITERM "B" -> "vdd"
+  ITERM "D" -> "gnd"
+INST "PM4" cell="sky130_fd_pr_main"/"pfet_01v8" xy=(67.925 96.125) orient="R0" bBox=((67.48 95.945) (83.37 97.305))
+  PROPS: w="1u" simM="1" ps="2.53u" pd="2.53u" as="265f" ad="265f" simW="1u" l="15u" tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="1u"
+  ITERM "S" -> "i2"
+  ITERM "G" -> "i1"
+  ITERM "B" -> "vdd"
+  ITERM "D" -> "gnd"
+INST "PM23" cell="sky130_fd_pr_main"/"pfet_01v8" xy=(62.75 96.125) orient="R0" bBox=((62.305 95.945) (64.475 111.305))
+  PROPS: simM="2" ps="30.53u" pd="15.28u" as="3.975p" ad="2.1p" simW="15u" w="30u" l="500n" fingers=2.0 tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="15u"
+  ITERM "S" -> "net100"
+  ITERM "S_source_2" -> "net100"
+  ITERM "G" -> "net21"
+  ITERM "G_gate_2" -> "net21"
+  ITERM "B" -> "vdd"
+  ITERM "D" -> "net12"
+INST "C5" cell="sky130_fd_pr_main"/"cap_mim_m3__base" xy=(25.4 52.465) orient="R0" bBox=((25.0 52.065) (32.75 59.765))
+  PROPS: area="47.955p" c="100.463f" perim="27.7u" w=6.95e-06 l=6.9e-06
+  ITERM "PLUS" -> "net12"
+  ITERM "MINUS" -> "net21"
+INST "C3" cell="sky130_fd_pr_main"/"cap_mim_m3__base" xy=(5.16 61.485) orient="R0" bBox=((4.76 61.085) (12.51 68.785))
+  PROPS: area="47.955p" c="100.463f" perim="27.7u" w=6.95e-06 l=6.9e-06
+  ITERM "PLUS" -> "net8"
+  ITERM "MINUS" -> "x"
+INST "C4" cell="sky130_fd_pr_main"/"cap_mim_m3__base" xy=(25.59 84.275) orient="R0" bBox=((25.19 83.875) (32.94 91.575))
+  PROPS: area="47.955p" c="100.463f" perim="27.7u" w=6.95e-06 l=6.9e-06
+  ITERM "PLUS" -> "net3"
+  ITERM "MINUS" -> "y"
+INST "PM27" cell="sky130_fd_pr_main"/"pfet_01v8" xy=(58.365 96.125) orient="R0" bBox=((57.92 95.945) (59.31 106.305))
+  PROPS: simM="1" ps="20.53u" pd="20.53u" as="2.65p" ad="2.65p" simW="10u" w="10u" l="500n" tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="10u"
+  ITERM "S" -> "i4"
+  ITERM "G" -> "vcn"
+  ITERM "B" -> "vdd"
+  ITERM "D" -> "net7"
+INST "PM26" cell="sky130_fd_pr_main"/"pfet_01v8" xy=(53.975 96.125) orient="R0" bBox=((53.53 95.945) (54.92 106.305))
+  PROPS: simM="1" ps="20.53u" pd="20.53u" as="2.65p" ad="2.65p" simW="10u" w="10u" l="500n" tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="10u"
+  ITERM "S" -> "vdd"
+  ITERM "G" -> "net11"
+  ITERM "B" -> "vdd"
+  ITERM "D" -> "net4"
+INST "PM25" cell="sky130_fd_pr_main"/"pfet_01v8" xy=(49.585 96.125) orient="R0" bBox=((49.14 95.945) (50.53 106.305))
+  PROPS: simM="1" ps="20.53u" pd="20.53u" as="2.65p" ad="2.65p" simW="10u" w="10u" l="500n" tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="10u"
+  ITERM "S" -> "i4"
+  ITERM "G" -> "net5"
+  ITERM "B" -> "vdd"
+  ITERM "D" -> "net2"
+INST "PM24" cell="sky130_fd_pr_main"/"pfet_01v8" xy=(45.195 96.125) orient="R0" bBox=((44.75 95.945) (46.14 106.305))
+  PROPS: simM="1" ps="20.53u" pd="20.53u" as="2.65p" ad="2.65p" simW="10u" w="10u" l="500n" tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="10u"
+  ITERM "S" -> "vdd"
+  ITERM "G" -> "net11"
+  ITERM "B" -> "vdd"
+  ITERM "D" -> "net11"
+INST "NM18" cell="sky130_fd_pr_main"/"nfet_01v8" xy=(74.225 15.15) orient="R0" bBox=((73.82 15.0) (75.13 25.3))
+  PROPS: simM="1" ps="20.53u" pd="20.53u" as="2.65p" ad="2.65p" simW="10u" w="10u" l="500n" tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="10u"
+  ITERM "S" -> "i3"
+  ITERM "G" -> "vcp"
+  ITERM "B" -> "gnd"
+  ITERM "D" -> "net4"
+INST "NM16" cell="sky130_fd_pr_main"/"nfet_01v8" xy=(69.915 15.15) orient="R0" bBox=((69.51 15.0) (70.82 25.3))
+  PROPS: w="10u" simM="1" ps="20.53u" pd="20.53u" as="2.65p" ad="2.65p" simW="10u" l="500n" tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="10u"
+  ITERM "S" -> "i3"
+  ITERM "G" -> "net6"
+  ITERM "B" -> "gnd"
+  ITERM "D" -> "net11"
+INST "NM19" cell="sky130_fd_pr_main"/"nfet_01v8" xy=(65.605 15.15) orient="R0" bBox=((65.2 15.0) (66.51 20.3))
+  PROPS: simM="1" ps="10.53u" pd="10.53u" as="1.325p" ad="1.325p" simW="5u" w="5u" l="500n" tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="5u"
+  ITERM "S" -> "gnd"
+  ITERM "G" -> "net2"
+  ITERM "B" -> "gnd"
+  ITERM "D" -> "net7"
+INST "NM17" cell="sky130_fd_pr_main"/"nfet_01v8" xy=(61.295 15.15) orient="R0" bBox=((60.89 15.0) (62.2 20.3))
+  PROPS: simM="1" ps="10.53u" pd="10.53u" as="1.325p" ad="1.325p" simW="5u" w="5u" l="500n" tapExtension="left 0.0 right 0.0 bottom 0.0 top 0.0 " fw="5u"
+  ITERM "S" -> "gnd"
+  ITERM "G" -> "net2"
+  ITERM "B" -> "gnd"
+  ITERM "D" -> "net2"
+
+=== VIAS (333) ===
+VIA "L1M1_C" xy=(91.69 63.27) orient="R0" bBox=((91.575 63.105) (91.805 63.435)) params=nil net="net5"
+VIA "L1M1_C" xy=(131.635 29.61) orient="R0" bBox=((131.52 29.445) (131.75 29.775)) params=nil net="x"
+VIA "L1M1_C" xy=(172.205 97.095) orient="R0" bBox=((172.09 96.93) (172.32 97.26)) params=nil net="vcp"
+VIA "L1M1_C" xy=(188.805 15.34) orient="R0" bBox=((188.69 15.175) (188.92 15.505)) params=nil net="x"
+VIA "L1M1_C" xy=(147.725 97.46) orient="R0" bBox=((147.61 97.295) (147.84 97.625)) params=nil net="x"
+VIA "L1M1_C" xy=(136.71 30.265) orient="R0" bBox=((136.595 30.1) (136.825 30.43)) params=nil net="y"
+VIA "L1M1_C" xy=(137.345 96.45) orient="R0" bBox=((137.23 96.285) (137.46 96.615)) params=nil net="y"
+VIA "L1M1_C" xy=(83.075 96.755) orient="R0" bBox=((82.96 96.59) (83.19 96.92)) params=nil net="gnd"
+VIA "L1M1_C" xy=(146.945 105.15) orient="R0" bBox=((146.83 104.985) (147.06 105.315)) params=nil net="net16"
+VIA "L1M1_C" xy=(127.83 115.83) orient="R0" bBox=((127.715 115.665) (127.945 115.995)) params=nil net="vdd"
+VIA "L1M1_C" xy=(112.295 125.9) orient="R0" bBox=((112.18 125.735) (112.41 126.065)) params=nil net="vdd"
+VIA "L1M1_C" xy=(153.635 115.78) orient="R0" bBox=((153.52 115.615) (153.75 115.945)) params=nil net="vdd"
+VIA "L1M1_C" xy=(121.86 96.42) orient="R0" bBox=((121.745 96.255) (121.975 96.585)) params=nil net="i1"
+VIA "L1M1_C" xy=(106.595 97.29) orient="R0" bBox=((106.48 97.125) (106.71 97.455)) params=nil net="vout"
+VIA "L1M1_C" xy=(173.5 96.45) orient="R0" bBox=((173.385 96.285) (173.615 96.615)) params=nil net="net21"
+VIA "L1M1_C" xy=(74.87 24.6) orient="R0" bBox=((74.755 24.435) (74.985 24.765)) params=nil net="net4"
+VIA "L1M1_C" xy=(91.685 25.24) orient="R0" bBox=((91.57 25.075) (91.8 25.405)) params=nil net="net5"
+VIA "L1M1_C" xy=(111.255 15.46) orient="R0" bBox=((111.14 15.295) (111.37 15.625)) params=nil net="gnd"
+VIA "L1M1_C" xy=(106.975 15.465) orient="R0" bBox=((106.86 15.3) (107.09 15.63)) params=nil net="gnd"
+VIA "L1M1_C" xy=(103.425 15.34) orient="R0" bBox=((103.31 15.175) (103.54 15.505)) params=nil net="gnd"
+VIA "L1M1_C" xy=(101.865 15.35) orient="R0" bBox=((101.75 15.185) (101.98 15.515)) params=nil net="gnd"
+VIA "L1M1_C" xy=(98.345 15.355) orient="R0" bBox=((98.23 15.19) (98.46 15.52)) params=nil net="gnd"
+VIA "L1M1_C" xy=(96.785 15.345) orient="R0" bBox=((96.67 15.18) (96.9 15.51)) params=nil net="gnd"
+VIA "L1M1_C" xy=(88.185 15.7) orient="R0" bBox=((88.07 15.535) (88.3 15.865)) params=nil net="gnd"
+VIA "L1M1_C" xy=(86.61 15.69) orient="R0" bBox=((86.495 15.525) (86.725 15.855)) params=nil net="gnd"
+VIA "L1M1_C" xy=(85.04 15.68) orient="R0" bBox=((84.925 15.515) (85.155 15.845)) params=nil net="gnd"
+VIA "L1M1_C" xy=(81.515 15.655) orient="R0" bBox=((81.4 15.49) (81.63 15.82)) params=nil net="gnd"
+VIA "L1M1_C" xy=(78.395 15.685) orient="R0" bBox=((78.28 15.52) (78.51 15.85)) params=nil net="gnd"
+VIA "L1M1_C" xy=(49.455 105.205) orient="R0" bBox=((49.34 105.04) (49.57 105.37)) params=nil net="i4"
+VIA "L1M1_C" xy=(65.465 15.445) orient="R0" bBox=((65.35 15.28) (65.58 15.61)) params=nil net="gnd"
+VIA "L1M1_C" xy=(61.145 15.465) orient="R0" bBox=((61.03 15.3) (61.26 15.63)) params=nil net="gnd"
+VIA "L1M1_C" xy=(126.545 29.6) orient="R0" bBox=((126.43 29.435) (126.66 29.765)) params=nil net="x"
+VIA "L1M1_C" xy=(188.785 43.855) orient="R0" bBox=((188.67 43.69) (188.9 44.02)) params=nil net="z"
+VIA "L1M1_C" xy=(132.19 97.115) orient="R0" bBox=((132.075 96.95) (132.305 97.28)) params=nil net="net9"
+VIA "L1M1_C" xy=(117.145 39.915) orient="R0" bBox=((117.03 39.75) (117.26 40.08)) params=nil net="net9"
+VIA "L1M1_C" xy=(188.79 35.215) orient="R0" bBox=((188.675 35.05) (188.905 35.38)) params=nil net="z"
+VIA "L1M1_C" xy=(58.985 96.715) orient="R0" bBox=((58.87 96.55) (59.1 96.88)) params=nil net="net7"
+VIA "L1M1_C" xy=(45.83 96.365) orient="R0" bBox=((45.715 96.2) (45.945 96.53)) params=nil net="net11"
+VIA "L1M1_C" xy=(70.565 24.585) orient="R0" bBox=((70.45 24.42) (70.68 24.75)) params=nil net="net11"
+VIA "L1M1_C" xy=(69.75 23.62) orient="R0" bBox=((69.635 23.455) (69.865 23.785)) params=nil net="i3"
+VIA "L1M1_C" xy=(80.745 31.655) orient="R0" bBox=((80.63 31.49) (80.86 31.82)) params=nil net="net5"
+VIA "L1M1_C" xy=(79.17 31.665) orient="R0" bBox=((79.055 31.5) (79.285 31.83)) params=nil net="net5"
+VIA "L1M1_C" xy=(91.685 64.595) orient="R0" bBox=((91.57 64.43) (91.8 64.76)) params=nil net="net5"
+VIA "L1M1_C" xy=(66.245 19.86) orient="R0" bBox=((66.13 19.695) (66.36 20.025)) params=nil net="net7"
+VIA "L1M1_C" xy=(79.955 15.65) orient="R0" bBox=((79.84 15.485) (80.07 15.815)) params=nil net="gnd"
+VIA "L1M1_C" xy=(91.7 34.24) orient="R0" bBox=((91.585 34.075) (91.815 34.405)) params=nil net="net5"
+VIA "L1M1_C" xy=(93.25 63.265) orient="R0" bBox=((93.135 63.1) (93.365 63.43)) params=nil net="net5"
+VIA "L1M1_C" xy=(135.93 24.005) orient="R0" bBox=((135.815 23.84) (136.045 24.17)) params=nil net="net49"
+VIA "L1M1_C" xy=(168.605 96.425) orient="R0" bBox=((168.49 96.26) (168.72 96.59)) params=nil net="net3"
+VIA "L1M1_C" xy=(50.225 96.365) orient="R0" bBox=((50.11 96.2) (50.34 96.53)) params=nil net="net2"
+VIA "L1M1_C" xy=(102.64 16.385) orient="R0" bBox=((102.525 16.22) (102.755 16.55)) params=nil net="net1"
+VIA "L1M1_C" xy=(120.695 16.34) orient="R0" bBox=((120.58 16.175) (120.81 16.505)) params=nil net="net1"
+VIA "L1M1_C" xy=(117.465 125.59) orient="R0" bBox=((117.35 125.425) (117.58 125.755)) params=nil net="vdd"
+VIA "L1M1_C" xy=(111.27 34.49) orient="R0" bBox=((111.155 34.325) (111.385 34.655)) params=nil net="gnd"
+VIA "L1M1_C" xy=(101.95 96.39) orient="R0" bBox=((101.835 96.225) (102.065 96.555)) params=nil net="gnd"
+VIA "L1M1_C" xy=(106.945 34.52) orient="R0" bBox=((106.83 34.355) (107.06 34.685)) params=nil net="gnd"
+VIA "L1M1_C" xy=(110.73 125.58) orient="R0" bBox=((110.615 125.415) (110.845 125.745)) params=nil net="vdd"
+VIA "L1M1_C" xy=(152.09 115.83) orient="R0" bBox=((151.975 115.665) (152.205 115.995)) params=nil net="vdd"
+VIA "L1M1_C" xy=(126.245 115.81) orient="R0" bBox=((126.13 115.645) (126.36 115.975)) params=nil net="vdd"
+VIA "L1M1_C" xy=(115.9 125.58) orient="R0" bBox=((115.785 125.415) (116.015 125.745)) params=nil net="vdd"
+VIA "L1M1_C" xy=(53.835 105.52) orient="R0" bBox=((53.72 105.355) (53.95 105.685)) params=nil net="vdd"
+VIA "L1M1_C" xy=(45.06 105.55) orient="R0" bBox=((44.945 105.385) (45.175 105.715)) params=nil net="vdd"
+VIA "M1M2_C" xy=(173.5 96.465) orient="R0" bBox=((173.37 96.305) (173.63 96.625)) params=nil net="net21"
+VIA "M1M2_C" xy=(152.37 95.87) orient="R0" bBox=((152.24 95.71) (152.5 96.03)) params=nil net="i2"
+VIA "M1M2_C" xy=(172.03 32.12) orient="R0" bBox=((171.9 31.96) (172.16 32.28)) params=nil net="vcp"
+VIA "M1M2_C" xy=(147.72 31.06) orient="R0" bBox=((147.59 30.9) (147.85 31.22)) params=nil net="x"
+VIA "M1M2_C" xy=(116.295 40.475) orient="R0" bBox=((116.165 40.315) (116.425 40.635)) params=nil net="net8"
+VIA "M1M2_C" xy=(108.98 35.295) orient="R0" bBox=((108.85 35.135) (109.11 35.455)) params=nil net="y"
+VIA "M1M2_C" xy=(108.97 23.175) orient="R0" bBox=((108.84 23.015) (109.1 23.335)) params=nil net="y"
+VIA "M1M2_C" xy=(75.42 95.855) orient="R0" bBox=((75.29 95.695) (75.55 96.015)) params=nil net="i1"
+VIA "M1M2_C" xy=(157.585 95.875) orient="R0" bBox=((157.455 95.715) (157.715 96.035)) params=nil net="vin-"
+VIA "M1M2_C" xy=(63.025 95.87) orient="R0" bBox=((62.895 95.71) (63.155 96.03)) params=nil net="net21"
+VIA "M1M2_C" xy=(158.05 95.93) orient="R0" bBox=((157.92 95.77) (158.18 96.09)) params=nil net="vin-"
+VIA "M1M2_C" xy=(158.06 95.45) orient="R0" bBox=((157.93 95.29) (158.19 95.61)) params=nil net="vin-"
+VIA "M1M2_C" xy=(121.425 94.215) orient="R0" bBox=((121.295 94.055) (121.555 94.375)) params=nil net="vin+"
+VIA "M1M2_C" xy=(172.205 97.1) orient="R0" bBox=((172.075 96.94) (172.335 97.26)) params=nil net="vcp"
+VIA "M1M2_C" xy=(147.73 15.36) orient="R0" bBox=((147.6 15.2) (147.86 15.52)) params=nil net="x"
+VIA "M1M2_C" xy=(147.735 97.445) orient="R0" bBox=((147.605 97.285) (147.865 97.605)) params=nil net="x"
+VIA "M1M2_C" xy=(137.325 32.62) orient="R0" bBox=((137.195 32.46) (137.455 32.78)) params=nil net="y"
+VIA "M1M2_C" xy=(136.72 32.6) orient="R0" bBox=((136.59 32.44) (136.85 32.76)) params=nil net="y"
+VIA "M1M2_C" xy=(136.74 30.275) orient="R0" bBox=((136.61 30.115) (136.87 30.435)) params=nil net="y"
+VIA "M1M2_C" xy=(137.35 96.44) orient="R0" bBox=((137.22 96.28) (137.48 96.6)) params=nil net="y"
+VIA "M1M2_C" xy=(83.075 96.78) orient="R0" bBox=((82.945 96.62) (83.205 96.94)) params=nil net="gnd"
+VIA "M1M2_C" xy=(64.175 103.62) orient="R0" bBox=((64.045 103.46) (64.305 103.78)) params=nil net="net100"
+VIA "M1M2_C" xy=(104.015 103.615) orient="R0" bBox=((103.885 103.455) (104.145 103.775)) params=nil net="net100"
+VIA "M1M2_C" xy=(121.88 96.43) orient="R0" bBox=((121.75 96.27) (122.01 96.59)) params=nil net="i1"
+VIA "M1M2_C" xy=(106.59 46.27) orient="R0" bBox=((106.46 46.11) (106.72 46.43)) params=nil net="vout"
+VIA "M1M2_C" xy=(106.605 97.305) orient="R0" bBox=((106.475 97.145) (106.735 97.465)) params=nil net="vout"
+VIA "M1M2_C" xy=(83.035 93.31) orient="R0" bBox=((82.905 93.15) (83.165 93.47)) params=nil net="gnd"
+VIA "M1M2_C" xy=(106.1 79.12) orient="R0" bBox=((105.97 78.96) (106.23 79.28)) params=nil net="net11"
+VIA "M1M2_C" xy=(74.84 26.99) orient="R0" bBox=((74.71 26.83) (74.97 27.15)) params=nil net="net4"
+VIA "M1M2_C" xy=(62.425 27.0) orient="R0" bBox=((62.295 26.84) (62.555 27.16)) params=nil net="net4"
+VIA "M1M2_C" xy=(74.86 24.605) orient="R0" bBox=((74.73 24.445) (74.99 24.765)) params=nil net="net4"
+VIA "M1M2_C" xy=(66.24 25.05) orient="R0" bBox=((66.11 24.89) (66.37 25.21)) params=nil net="net7"
+VIA "M1M2_C" xy=(58.985 25.07) orient="R0" bBox=((58.855 24.91) (59.115 25.23)) params=nil net="net7"
+VIA "M1M2_C" xy=(68.065 23.635) orient="R0" bBox=((67.935 23.475) (68.195 23.795)) params=nil net="i3"
+VIA "M1M2_C" xy=(68.04 61.73) orient="R0" bBox=((67.91 61.57) (68.17 61.89)) params=nil net="i3"
+VIA "M1M2_C" xy=(116.285 62.39) orient="R0" bBox=((116.155 62.23) (116.415 62.55)) params=nil net="net8"
+VIA "M1M2_C" xy=(152.375 90.42) orient="R0" bBox=((152.245 90.26) (152.505 90.58)) params=nil net="i2"
+VIA "M1M2_C" xy=(127.05 90.41) orient="R0" bBox=((126.92 90.25) (127.18 90.57)) params=nil net="i2"
+VIA "M1M2_C" xy=(86.61 35.005) orient="R0" bBox=((86.48 34.845) (86.74 35.165)) params=nil net="x"
+VIA "M1M2_C" xy=(90.055 35.04) orient="R0" bBox=((89.925 34.88) (90.185 35.2)) params=nil net="x"
+VIA "M1M2_C" xy=(86.605 34.09) orient="R0" bBox=((86.475 33.93) (86.735 34.25)) params=nil net="x"
+VIA "M1M2_C" xy=(173.89 95.785) orient="R0" bBox=((173.76 95.625) (174.02 95.945)) params=nil net="z"
+VIA "M1M2_C" xy=(173.9 35.245) orient="R0" bBox=((173.77 35.085) (174.03 35.405)) params=nil net="z"
+VIA "M1M2_C" xy=(132.195 39.9) orient="R0" bBox=((132.065 39.74) (132.325 40.06)) params=nil net="net9"
+VIA "M1M2_C" xy=(132.175 97.12) orient="R0" bBox=((132.045 96.96) (132.305 97.28)) params=nil net="net9"
+VIA "M1M2_C" xy=(74.345 25.44) orient="R0" bBox=((74.215 25.28) (74.475 25.6)) params=nil net="vcp"
+VIA "M1M2_C" xy=(74.445 32.105) orient="R0" bBox=((74.315 31.945) (74.575 32.265)) params=nil net="vcp"
+VIA "M1M2_C" xy=(64.71 95.96) orient="R0" bBox=((64.58 95.8) (64.84 96.12)) params=nil net="net21"
+VIA "M1M2_C" xy=(66.13 59.62) orient="R0" bBox=((66.0 59.46) (66.26 59.78)) params=nil net="net21"
+VIA "M1M2_C" xy=(63.4 95.255) orient="R0" bBox=((63.27 95.095) (63.53 95.415)) params=nil net="net12"
+VIA "M1M2_C" xy=(114.045 31.075) orient="R0" bBox=((113.915 30.915) (114.175 31.235)) params=nil net="x"
+VIA "M1M2_C" xy=(114.045 35.295) orient="R0" bBox=((113.915 35.135) (114.175 35.455)) params=nil net="x"
+VIA "M1M2_C" xy=(173.9 36.59) orient="R0" bBox=((173.77 36.43) (174.03 36.75)) params=nil net="z"
+VIA "M1M2_C" xy=(75.415 82.535) orient="R0" bBox=((75.285 82.375) (75.545 82.695)) params=nil net="i1"
+VIA "M1M2_C" xy=(167.96 36.595) orient="R0" bBox=((167.83 36.435) (168.09 36.755)) params=nil net="z"
+VIA "M1M2_C" xy=(120.12 31.35) orient="R0" bBox=((119.99 31.19) (120.25 31.51)) params=nil net="vcn"
+VIA "M1M2_C" xy=(120.1 94.525) orient="R0" bBox=((119.97 94.365) (120.23 94.685)) params=nil net="vcn"
+VIA "M1M2_C" xy=(17.945 105.71) orient="R0" bBox=((17.815 105.55) (18.075 105.87)) params=nil net="i3"
+VIA "M1M2_C" xy=(142.755 95.9) orient="R0" bBox=((142.625 95.74) (142.885 96.06)) params=nil net="vin-"
+VIA "M1M2_C" xy=(142.585 17.785) orient="R0" bBox=((142.455 17.625) (142.715 17.945)) params=nil net="vin-"
+VIA "M1M2_C" xy=(58.255 34.405) orient="R0" bBox=((58.125 34.245) (58.385 34.565)) params=nil net="vcn"
+VIA "M1M2_C" xy=(58.365 95.945) orient="R0" bBox=((58.235 95.785) (58.495 96.105)) params=nil net="vcn"
+VIA "M1M2_C" xy=(103.195 30.325) orient="R0" bBox=((103.065 30.165) (103.325 30.485)) params=nil net="z"
+VIA "M1M2_C" xy=(103.2 36.61) orient="R0" bBox=((103.07 36.45) (103.33 36.77)) params=nil net="z"
+VIA "M1M2_C" xy=(65.595 95.245) orient="R0" bBox=((65.465 95.085) (65.725 95.405)) params=nil net="net12"
+VIA "M1M2_C" xy=(58.32 94.535) orient="R0" bBox=((58.19 94.375) (58.45 94.695)) params=nil net="vcn"
+VIA "M1M2_C" xy=(121.465 95.94) orient="R0" bBox=((121.335 95.78) (121.595 96.1)) params=nil net="vin+"
+VIA "M1M2_C" xy=(22.315 22.855) orient="R0" bBox=((22.185 22.695) (22.445 23.015)) params=nil net="vin+"
+VIA "M1M2_C" xy=(54.285 94.82) orient="R0" bBox=((54.155 94.66) (54.415 94.98)) params=nil net="net11"
+VIA "M1M2_C" xy=(106.14 95.775) orient="R0" bBox=((106.01 95.615) (106.27 95.935)) params=nil net="net11"
+VIA "M1M2_C" xy=(17.92 61.84) orient="R0" bBox=((17.79 61.68) (18.05 62.0)) params=nil net="i3"
+VIA "M1M2_C" xy=(71.67 79.105) orient="R0" bBox=((71.54 78.945) (71.8 79.265)) params=nil net="net11"
+VIA "M1M2_C" xy=(70.57 24.585) orient="R0" bBox=((70.44 24.425) (70.7 24.745)) params=nil net="net11"
+VIA "M1M2_C" xy=(54.245 79.105) orient="R0" bBox=((54.115 78.945) (54.375 79.265)) params=nil net="net11"
+VIA "M1M2_C" xy=(140.99 75.435) orient="R0" bBox=((140.86 75.275) (141.12 75.595)) params=nil net="net5"
+VIA "M1M2_C" xy=(140.99 96.41) orient="R0" bBox=((140.86 96.25) (141.12 96.57)) params=nil net="net5"
+VIA "M1M2_C" xy=(66.245 19.86) orient="R0" bBox=((66.115 19.7) (66.375 20.02)) params=nil net="net7"
+VIA "M1M2_C" xy=(160.61 96.68) orient="R0" bBox=((160.48 96.52) (160.74 96.84)) params=nil net="net8"
+VIA "M1M2_C" xy=(160.605 62.4) orient="R0" bBox=((160.475 62.24) (160.735 62.56)) params=nil net="net8"
+VIA "M1M2_C" xy=(108.91 111.11) orient="R0" bBox=((108.78 110.95) (109.04 111.27)) params=nil net="net6"
+VIA "M1M2_C" xy=(70.265 25.41) orient="R0" bBox=((70.135 25.25) (70.395 25.57)) params=nil net="net6"
+VIA "M1M2_C" xy=(70.25 87.96) orient="R0" bBox=((70.12 87.8) (70.38 88.12)) params=nil net="net6"
+VIA "M1M2_C" xy=(108.955 87.965) orient="R0" bBox=((108.825 87.805) (109.085 88.125)) params=nil net="net6"
+VIA "M1M2_C" xy=(49.795 95.88) orient="R0" bBox=((49.665 95.72) (49.925 96.04)) params=nil net="net5"
+VIA "M1M2_C" xy=(49.825 75.45) orient="R0" bBox=((49.695 75.29) (49.955 75.61)) params=nil net="net5"
+VIA "M1M2_C" xy=(91.64 75.395) orient="R0" bBox=((91.51 75.235) (91.77 75.555)) params=nil net="net5"
+VIA "M1M2_C" xy=(91.685 64.61) orient="R0" bBox=((91.555 64.45) (91.815 64.77)) params=nil net="net5"
+VIA "M1M2_C" xy=(58.99 96.71) orient="R0" bBox=((58.86 96.55) (59.12 96.87)) params=nil net="net7"
+VIA "M1M2_C" xy=(62.33 95.635) orient="R0" bBox=((62.2 95.475) (62.46 95.795)) params=nil net="net4"
+VIA "M1M2_C" xy=(41.175 112.37) orient="R0" bBox=((41.045 112.21) (41.305 112.53)) params=nil net="i4"
+VIA "M1M2_C" xy=(121.88 82.525) orient="R0" bBox=((121.75 82.365) (122.01 82.685)) params=nil net="i1"
+VIA "M1M2_C" xy=(173.465 59.625) orient="R0" bBox=((173.335 59.465) (173.595 59.785)) params=nil net="net21"
+VIA "M1M2_C" xy=(82.31 34.05) orient="R0" bBox=((82.18 33.89) (82.44 34.21)) params=nil net="y"
+VIA "M1M2_C" xy=(82.3 23.16) orient="R0" bBox=((82.17 23.0) (82.43 23.32)) params=nil net="y"
+VIA "M1M2_C" xy=(135.5 95.86) orient="R0" bBox=((135.37 95.7) (135.63 96.02)) params=nil net="vin+"
+VIA "M1M2_C" xy=(135.49 94.225) orient="R0" bBox=((135.36 94.065) (135.62 94.385)) params=nil net="vin+"
+VIA "M1M2_C" xy=(86.68 96.35) orient="R0" bBox=((86.55 96.19) (86.81 96.51)) params=nil net="i2"
+VIA "M1M2_C" xy=(86.685 90.445) orient="R0" bBox=((86.555 90.285) (86.815 90.605)) params=nil net="i2"
+VIA "M1M2_C" xy=(168.615 96.425) orient="R0" bBox=((168.485 96.265) (168.745 96.585)) params=nil net="net3"
+VIA "M1M2_C" xy=(50.23 65.39) orient="R0" bBox=((50.1 65.23) (50.36 65.55)) params=nil net="net2"
+VIA "M1M2_C" xy=(50.23 96.385) orient="R0" bBox=((50.1 96.225) (50.36 96.545)) params=nil net="net2"
+VIA "M1M2_C" xy=(64.205 65.325) orient="R0" bBox=((64.075 65.165) (64.335 65.485)) params=nil net="net2"
+VIA "M1M2_C" xy=(64.205 20.35) orient="R0" bBox=((64.075 20.19) (64.335 20.51)) params=nil net="net2"
+VIA "M1M2_C" xy=(90.065 31.105) orient="R0" bBox=((89.935 30.945) (90.195 31.265)) params=nil net="x"
+VIA "M1M2_C" xy=(107.34 93.305) orient="R0" bBox=((107.21 93.145) (107.47 93.465)) params=nil net="gnd"
+VIA "M1M2_C" xy=(101.945 93.32) orient="R0" bBox=((101.815 93.16) (102.075 93.48)) params=nil net="gnd"
+VIA "M1M2_C" xy=(101.95 96.385) orient="R0" bBox=((101.82 96.225) (102.08 96.545)) params=nil net="gnd"
+VIA "M1M2_C" xy=(106.945 34.53) orient="R0" bBox=((106.815 34.37) (107.075 34.69)) params=nil net="gnd"
+VIA "M1M2_C" xy=(126.995 93.8) orient="R0" bBox=((126.865 93.64) (127.125 93.96)) params=nil net="i2"
+VIA "M1M2_C" xy=(86.67 93.81) orient="R0" bBox=((86.54 93.65) (86.8 93.97)) params=nil net="i2"
+VIA "polyConn" xy=(115.965 40.445) orient="R0" bBox=((115.78 40.26) (116.15 40.63)) params=nil net="net8"
+VIA "polyConn" xy=(103.03 30.455) orient="R0" bBox=((102.845 30.27) (103.215 30.64)) params=nil net="z"
+VIA "polyConn" xy=(107.325 35.425) orient="R0" bBox=((107.14 35.24) (107.51 35.61)) params=nil net="y"
+VIA "polyConn" xy=(121.855 31.43) orient="R0" bBox=((121.67 31.245) (122.04 31.615)) params=nil net="vcn"
+VIA "polyConn" xy=(121.06 31.43) orient="R0" bBox=((120.875 31.245) (121.245 31.615)) params=nil net="vcn"
+VIA "polyConn" xy=(158.49 95.79) orient="R0" bBox=((158.305 95.605) (158.675 95.975)) params=nil net="vin-"
+VIA "polyConn" xy=(157.635 95.79) orient="R0" bBox=((157.45 95.605) (157.82 95.975)) params=nil net="vin-"
+VIA "polyConn" xy=(148.27 95.79) orient="R0" bBox=((148.085 95.605) (148.455 95.975)) params=nil net="vin-"
+VIA "polyConn" xy=(147.315 95.79) orient="R0" bBox=((147.13 95.605) (147.5 95.975)) params=nil net="vin-"
+VIA "polyConn" xy=(137.77 95.79) orient="R0" bBox=((137.585 95.605) (137.955 95.975)) params=nil net="vin+"
+VIA "polyConn" xy=(136.95 95.79) orient="R0" bBox=((136.765 95.605) (137.135 95.975)) params=nil net="vin+"
+VIA "polyConn" xy=(132.555 95.79) orient="R0" bBox=((132.37 95.605) (132.74 95.975)) params=nil net="vin+"
+VIA "polyConn" xy=(131.835 95.79) orient="R0" bBox=((131.65 95.605) (132.02 95.975)) params=nil net="vin+"
+VIA "polyConn" xy=(54.245 95.79) orient="R0" bBox=((54.06 95.605) (54.43 95.975)) params=nil net="net11"
+VIA "polyConn" xy=(45.33 95.785) orient="R0" bBox=((45.145 95.6) (45.515 95.97)) params=nil net="net11"
+VIA "polyConn" xy=(127.42 95.79) orient="R0" bBox=((127.235 95.605) (127.605 95.975)) params=nil net="i2"
+VIA "polyConn" xy=(126.61 95.79) orient="R0" bBox=((126.425 95.605) (126.795 95.975)) params=nil net="i2"
+VIA "polyConn" xy=(97.565 30.56) orient="R0" bBox=((97.38 30.375) (97.75 30.745)) params=nil net="z"
+VIA "polyConn" xy=(87.74 34.21) orient="R0" bBox=((87.555 34.025) (87.925 34.395)) params=nil net="x"
+VIA "polyConn" xy=(86.995 34.21) orient="R0" bBox=((86.81 34.025) (87.18 34.395)) params=nil net="x"
+VIA "polyConn" xy=(85.41 34.21) orient="R0" bBox=((85.225 34.025) (85.595 34.395)) params=nil net="x"
+VIA "polyConn" xy=(74.455 25.46) orient="R0" bBox=((74.27 25.275) (74.64 25.645)) params=nil net="vcp"
+VIA "polyConn" xy=(63.8 95.79) orient="R0" bBox=((63.615 95.605) (63.985 95.975)) params=nil net="net21"
+VIA "polyConn" xy=(111.68 35.46) orient="R0" bBox=((111.495 35.275) (111.865 35.645)) params=nil net="x"
+VIA "polyConn" xy=(167.955 95.79) orient="R0" bBox=((167.77 95.605) (168.14 95.975)) params=nil net="z"
+VIA "polyConn" xy=(137.15 31.46) orient="R0" bBox=((136.965 31.275) (137.335 31.645)) params=nil net="vcn"
+VIA "polyConn" xy=(136.39 31.46) orient="R0" bBox=((136.205 31.275) (136.575 31.645)) params=nil net="vcn"
+VIA "polyConn" xy=(131.995 31.46) orient="R0" bBox=((131.81 31.275) (132.18 31.645)) params=nil net="vcn"
+VIA "polyConn" xy=(131.25 31.46) orient="R0" bBox=((131.065 31.275) (131.435 31.645)) params=nil net="vcn"
+VIA "polyConn" xy=(126.965 31.46) orient="R0" bBox=((126.78 31.275) (127.15 31.645)) params=nil net="vcn"
+VIA "polyConn" xy=(126.13 31.46) orient="R0" bBox=((125.945 31.275) (126.315 31.645)) params=nil net="vcn"
+VIA "polyConn" xy=(142.205 95.79) orient="R0" bBox=((142.02 95.605) (142.39 95.975)) params=nil net="vin-"
+VIA "polyConn" xy=(102.27 30.46) orient="R0" bBox=((102.085 30.275) (102.455 30.645)) params=nil net="z"
+VIA "polyConn" xy=(58.615 95.79) orient="R0" bBox=((58.43 95.605) (58.8 95.975)) params=nil net="vcn"
+VIA "polyConn" xy=(121.45 95.79) orient="R0" bBox=((121.265 95.605) (121.635 95.975)) params=nil net="vin+"
+VIA "polyConn" xy=(111.18 95.79) orient="R0" bBox=((110.995 95.605) (111.365 95.975)) params=nil net="net12"
+VIA "polyConn" xy=(106.265 95.73) orient="R0" bBox=((106.08 95.545) (106.45 95.915)) params=nil net="net11"
+VIA "polyConn" xy=(111.91 95.79) orient="R0" bBox=((111.725 95.605) (112.095 95.975)) params=nil net="net12"
+VIA "polyConn" xy=(107.065 95.73) orient="R0" bBox=((106.88 95.545) (107.25 95.915)) params=nil net="net11"
+VIA "polyConn" xy=(116.81 40.46) orient="R0" bBox=((116.625 40.275) (116.995 40.645)) params=nil net="net8"
+VIA "polyConn" xy=(70.035 25.46) orient="R0" bBox=((69.85 25.275) (70.22 25.645)) params=nil net="net6"
+VIA "polyConn" xy=(49.79 95.79) orient="R0" bBox=((49.605 95.605) (49.975 95.975)) params=nil net="net5"
+VIA "polyConn" xy=(80.335 34.21) orient="R0" bBox=((80.15 34.025) (80.52 34.395)) params=nil net="y"
+VIA "polyConn" xy=(81.105 34.21) orient="R0" bBox=((80.92 34.025) (81.29 34.395)) params=nil net="y"
+VIA "polyConn" xy=(78.82 34.21) orient="R0" bBox=((78.635 34.025) (79.005 34.395)) params=nil net="y"
+VIA "polyConn" xy=(79.55 34.21) orient="R0" bBox=((79.365 34.025) (79.735 34.395)) params=nil net="y"
+VIA "polyConn" xy=(142.925 95.79) orient="R0" bBox=((142.74 95.605) (143.11 95.975)) params=nil net="vin-"
+VIA "polyConn" xy=(92.85 65.43) orient="R0" bBox=((92.665 65.245) (93.035 65.615)) params=nil net="net2"
+VIA "polyConn" xy=(92.085 65.425) orient="R0" bBox=((91.9 65.24) (92.27 65.61)) params=nil net="net2"
+VIA "polyConn" xy=(65.865 20.46) orient="R0" bBox=((65.68 20.275) (66.05 20.645)) params=nil net="net2"
+VIA "polyConn" xy=(61.58 20.46) orient="R0" bBox=((61.395 20.275) (61.765 20.645)) params=nil net="net2"
+VIA "polyConn" xy=(86.19 34.21) orient="R0" bBox=((86.005 34.025) (86.375 34.395)) params=nil net="x"
+VIA "L1M1_C" xy=(50.14 65.315) orient="R0" bBox=((49.995 65.2) (50.285 65.43)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="net2"
+VIA "L1M1_C" xy=(126.545 30.0) orient="R0" bBox=((126.4 29.885) (126.69 30.115)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="x"
+VIA "L1M1_C" xy=(54.64 96.68) orient="R0" bBox=((54.495 96.565) (54.785 96.795)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="net4"
+VIA "L1M1_C" xy=(92.475 46.25) orient="R0" bBox=((92.33 46.135) (92.62 46.365)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="vout"
+VIA "L1M1_C" xy=(116.685 104.0) orient="R0" bBox=((116.54 103.885) (116.83 104.115)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="net100"
+VIA "L1M1_C" xy=(116.365 39.825) orient="R0" bBox=((116.22 39.71) (116.51 39.94)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="net12"
+VIA "L1M1_C" xy=(63.395 96.965) orient="R0" bBox=((63.25 96.85) (63.54 97.08)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="net12"
+VIA "L1M1_C" xy=(127.025 107.2) orient="R0" bBox=((126.88 107.085) (127.17 107.315)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="net16"
+VIA "L1M1_C" xy=(121.075 107.2) orient="R0" bBox=((120.93 107.085) (121.22 107.315)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="net16"
+VIA "L1M1_C" xy=(141.755 105.15) orient="R0" bBox=((141.61 105.035) (141.9 105.265)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="net16"
+VIA "L1M1_C" xy=(146.925 103.995) orient="R0" bBox=((146.78 103.88) (147.07 104.11)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="net16"
+VIA "L1M1_C" xy=(148.485 103.995) orient="R0" bBox=((148.34 103.88) (148.63 104.11)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="net16"
+VIA "L1M1_C" xy=(122.635 107.2) orient="R0" bBox=((122.49 107.085) (122.78 107.315)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="net16"
+VIA "L1M1_C" xy=(127.025 105.475) orient="R0" bBox=((126.88 105.36) (127.17 105.59)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="net16"
+VIA "L1M1_C" xy=(143.275 105.475) orient="R0" bBox=((143.13 105.36) (143.42 105.59)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="net16"
+VIA "L1M1_C" xy=(67.795 96.625) orient="R0" bBox=((67.65 96.51) (67.94 96.74)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="i2"
+VIA "L1M1_C" xy=(131.415 107.2) orient="R0" bBox=((131.27 107.085) (131.56 107.315)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="net69"
+VIA "L1M1_C" xy=(158.825 107.2) orient="R0" bBox=((158.68 107.085) (158.97 107.315)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="net69"
+VIA "L1M1_C" xy=(157.265 107.2) orient="R0" bBox=((157.12 107.085) (157.41 107.315)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="net69"
+VIA "L1M1_C" xy=(152.875 107.2) orient="R0" bBox=((152.73 107.085) (153.02 107.315)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="net69"
+VIA "L1M1_C" xy=(138.485 107.2) orient="R0" bBox=((138.34 107.085) (138.63 107.315)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="net69"
+VIA "L1M1_C" xy=(136.585 107.2) orient="R0" bBox=((136.44 107.085) (136.73 107.315)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="net69"
+VIA "L1M1_C" xy=(136.725 23.15) orient="R0" bBox=((136.58 23.035) (136.87 23.265)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="y"
+VIA "L1M1_C" xy=(188.625 63.745) orient="R0" bBox=((188.48 63.63) (188.77 63.86)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="y"
+VIA "L1M1_C" xy=(121.455 23.15) orient="R0" bBox=((121.31 23.035) (121.6 23.265)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="y"
+VIA "L1M1_C" xy=(61.935 19.93) orient="R0" bBox=((61.79 19.815) (62.08 20.045)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="net2"
+VIA "L1M1_C" xy=(93.255 34.24) orient="R0" bBox=((93.11 34.125) (93.4 34.355)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="net5"
+VIA "L1M1_C" xy=(142.53 96.43) orient="R0" bBox=((142.385 96.315) (142.675 96.545)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="net5"
+VIA "L1M1_C" xy=(115.585 24.525) orient="R0" bBox=((115.44 24.41) (115.73 24.64)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="net9"
+VIA "L1M1_C" xy=(122.235 16.345) orient="R0" bBox=((122.09 16.23) (122.38 16.46)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="net1"
+VIA "L1M1_C" xy=(127.325 22.0) orient="R0" bBox=((127.18 21.885) (127.47 22.115)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="net28"
+VIA "L1M1_C" xy=(107.745 22.0) orient="R0" bBox=((107.6 21.885) (107.89 22.115)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="net28"
+VIA "L1M1_C" xy=(125.765 21.985) orient="R0" bBox=((125.62 21.87) (125.91 22.1)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="net28"
+VIA "L1M1_C" xy=(130.855 22.65) orient="R0" bBox=((130.71 22.535) (131.0 22.765)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="net36"
+VIA "L1M1_C" xy=(132.415 22.325) orient="R0" bBox=((132.27 22.21) (132.56 22.44)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="net36"
+VIA "L1M1_C" xy=(112.055 23.995) orient="R0" bBox=((111.91 23.88) (112.2 24.11)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="net49"
+VIA "L1M1_C" xy=(137.505 23.92) orient="R0" bBox=((137.36 23.805) (137.65 24.035)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.0))) net="net49"
+VIA "L1M1_C" xy=(69.775 20.15) orient="R0" bBox=((69.63 19.905) (69.92 20.265)) params=(("layer1Enc" (0.06 0.03)) ("layer2Offset" (0.0 -0.08))) net="i3"
+VIA "L1M1_C" xy=(74.085 20.15) orient="R0" bBox=((73.94 19.905) (74.23 20.265)) params=(("layer1Enc" (0.06 0.03)) ("layer2Offset" (0.0 -0.08))) net="i3"
+VIA "L1M1_C" xy=(49.445 101.125) orient="R0" bBox=((49.3 100.88) (49.59 101.24)) params=(("layer1Enc" (0.06 0.03)) ("layer2Offset" (0.0 -0.08))) net="i4"
+VIA "L1M1_C" xy=(58.225 101.125) orient="R0" bBox=((58.08 100.88) (58.37 101.24)) params=(("layer1Enc" (0.06 0.03)) ("layer2Offset" (0.0 -0.08))) net="i4"
+VIA "L1M1_C" xy=(121.855 106.125) orient="R0" bBox=((121.71 105.88) (122.0 106.24)) params=(("layer1Enc" (0.06 0.03)) ("layer2Offset" (0.0 -0.08))) net="i1"
+VIA "L1M1_C" xy=(158.045 106.125) orient="R0" bBox=((157.9 105.88) (158.19 106.24)) params=(("layer1Enc" (0.06 0.03)) ("layer2Offset" (0.0 -0.08))) net="i1"
+VIA "L1M1_C" xy=(64.175 103.625) orient="R0" bBox=((64.03 103.38) (64.32 103.74)) params=(("layer1Enc" (0.06 0.03)) ("layer2Offset" (0.0 -0.08))) net="net100"
+VIA "L1M1_C" xy=(62.615 103.625) orient="R0" bBox=((62.47 103.38) (62.76 103.74)) params=(("layer1Enc" (0.06 0.03)) ("layer2Offset" (0.0 -0.08))) net="net100"
+VIA "L1M1_C" xy=(107.39 111.125) orient="R0" bBox=((107.245 110.88) (107.535 111.24)) params=(("layer1Enc" (0.06 0.03)) ("layer2Offset" (0.0 -0.08))) net="net6"
+VIA "L1M1_C" xy=(105.84 111.125) orient="R0" bBox=((105.695 110.88) (105.985 111.24)) params=(("layer1Enc" (0.06 0.03)) ("layer2Offset" (0.0 -0.08))) net="net6"
+VIA "L1M1_C" xy=(107.39 111.125) orient="R0" bBox=((107.245 110.88) (107.535 111.24)) params=(("layer1Enc" (0.06 0.03)) ("layer2Offset" (0.0 -0.08))) net="net6"
+VIA "L1M1_C" xy=(111.515 111.125) orient="R0" bBox=((111.37 110.88) (111.66 111.24)) params=(("layer1Enc" (0.06 0.03)) ("layer2Offset" (0.0 -0.08))) net="net6"
+VIA "L1M1_C" xy=(86.675 96.37) orient="R0" bBox=((86.53 96.125) (86.82 96.485)) params=(("layer1Enc" (0.06 0.03)) ("layer2Offset" (0.0 -0.08))) net="i2"
+VIA "L1M1_C" xy=(131.635 31.065) orient="R0" bBox=((131.49 30.82) (131.78 31.18)) params=(("layer1Enc" (0.06 0.03)) ("layer2Offset" (0.0 -0.08))) net="x"
+VIA "L1M1_C" xy=(80.735 25.26) orient="R0" bBox=((80.59 25.015) (80.88 25.375)) params=(("layer1Enc" (0.06 0.03)) ("layer2Offset" (0.0 -0.08))) net="net5"
+VIA "L1M1_C" xy=(79.175 25.28) orient="R0" bBox=((79.03 25.035) (79.32 25.395)) params=(("layer1Enc" (0.06 0.03)) ("layer2Offset" (0.0 -0.08))) net="net5"
+VIA "L1M1_C" xy=(163.715 96.71) orient="R0" bBox=((163.57 96.465) (163.86 96.825)) params=(("layer1Enc" (0.06 0.03)) ("layer2Offset" (0.0 -0.08))) net="net8"
+VIA "L1M1_C" xy=(117.145 27.65) orient="R0" bBox=((117.0 27.405) (117.29 27.765)) params=(("layer1Enc" (0.06 0.03)) ("layer2Offset" (0.0 -0.08))) net="net9"
+VIA "L1M1_C" xy=(115.585 27.65) orient="R0" bBox=((115.44 27.405) (115.73 27.765)) params=(("layer1Enc" (0.06 0.03)) ("layer2Offset" (0.0 -0.08))) net="net9"
+VIA "L1M1_C" xy=(87.385 24.525) orient="R0" bBox=((87.24 24.28) (87.53 24.64)) params=(("layer1Enc" (0.06 0.03)) ("layer2Offset" (0.0 -0.08))) net="net9"
+VIA "L1M1_C" xy=(87.385 24.525) orient="R0" bBox=((87.24 24.28) (87.53 24.64)) params=(("layer1Enc" (0.06 0.03)) ("layer2Offset" (0.0 -0.08))) net="net9"
+VIA "L1M1_C" xy=(85.825 24.525) orient="R0" bBox=((85.68 24.28) (85.97 24.64)) params=(("layer1Enc" (0.06 0.03)) ("layer2Offset" (0.0 -0.08))) net="net9"
+VIA "L1M1_C" xy=(97.565 22.65) orient="R0" bBox=((97.42 22.405) (97.71 22.765)) params=(("layer1Enc" (0.06 0.03)) ("layer2Offset" (0.0 -0.08))) net="net36"
+VIA "L1M1_C" xy=(162.435 97.625) orient="R0" bBox=((162.29 97.38) (162.58 97.74)) params=(("layer1Enc" (0.06 0.03)) ("layer2Offset" (0.0 -0.08))) net="vcn"
+VIA "L1M1_C" xy=(167.325 97.625) orient="R0" bBox=((167.18 97.38) (167.47 97.74)) params=(("layer1Enc" (0.06 0.03)) ("layer2Offset" (0.0 -0.08))) net="vcn"
+VIA "M3M4_C" xy=(32.09 93.175) orient="R0" bBox=((31.9 93.01) (32.28 93.34)) params=(("layer2Enc" (0.09 0.06))) net="net3"
+VIA "M3M4_C" xy=(31.9 80.0) orient="R0" bBox=((31.71 79.835) (32.09 80.165)) params=(("layer2Enc" (0.09 0.06))) net="net12"
+VIA "M3M4_C" xy=(11.65 73.555) orient="R0" bBox=((11.46 73.39) (11.84 73.72)) params=(("layer2Enc" (0.09 0.06))) net="net8"
+VIA "M2M3_C" xy=(33.99 92.1) orient="R0" bBox=((33.825 91.915) (34.155 92.285)) params=nil net="net3"
+VIA "M2M3_C" xy=(107.065 95.19) orient="R0" bBox=((106.9 95.005) (107.23 95.375)) params=nil net="net11"
+VIA "M2M3_C" xy=(106.125 95.19) orient="R0" bBox=((105.96 95.005) (106.29 95.375)) params=nil net="net11"
+VIA "M2M3_C" xy=(173.485 94.0) orient="R0" bBox=((173.32 93.815) (173.65 94.185)) params=nil net="net21"
+VIA "M2M3_C" xy=(66.145 94.0) orient="R0" bBox=((65.98 93.815) (66.31 94.185)) params=nil net="net21"
+VIA "M2M3_C" xy=(116.27 73.69) orient="R0" bBox=((116.105 73.505) (116.435 73.875)) params=nil net="net8"
+VIA "M2M3_C" xy=(64.71 94.0) orient="R0" bBox=((64.545 93.815) (64.875 94.185)) params=nil net="net21"
+VIA "M2M3_C" xy=(33.955 93.175) orient="R0" bBox=((33.79 92.99) (34.12 93.36)) params=nil net="net3"
+VIA "M2M3_C" xy=(66.145 93.105) orient="R0" bBox=((65.98 92.92) (66.31 93.29)) params=nil net="net21"
+VIA "M2M3_C" xy=(121.435 64.595) orient="R0" bBox=((121.27 64.41) (121.6 64.78)) params=nil net="vin+"
+VIA "M2M3_C" xy=(22.32 64.58) orient="R0" bBox=((22.155 64.395) (22.485 64.765)) params=nil net="vin+"
+VIA "M2M3_C" xy=(168.555 92.135) orient="R0" bBox=((168.39 91.95) (168.72 92.32)) params=nil net="net3"
+VIA "M2M3_C" xy=(48.0 59.615) orient="R0" bBox=((47.835 59.43) (48.165 59.8)) params=nil net="net21"
+VIA "M2M3_C" xy=(63.395 80.0) orient="R0" bBox=((63.23 79.815) (63.56 80.185)) params=nil net="net12"
+VIA "M2M3_C" xy=(32.79 84.025) orient="R0" bBox=((32.625 83.84) (32.955 84.21)) params=nil net="y"
+VIA "M2M3_C" xy=(12.36 61.235) orient="R0" bBox=((12.195 61.05) (12.525 61.42)) params=nil net="x"
+VIA "M1M2_C" xy=(107.065 95.675) orient="R0" bBox=((106.905 95.515) (107.225 95.835)) params=(("layer2Enc" (0.085 0.055))) net="net11"
+VIA "M1M2_C" xy=(12.7 33.765) orient="R0" bBox=((12.54 33.605) (12.86 33.925)) params=(("layer2Enc" (0.085 0.055))) net="x"
+VIA "M1M2_C" xy=(137.32 63.745) orient="R0" bBox=((137.16 63.585) (137.48 63.905)) params=(("layer2Enc" (0.085 0.055))) net="y"
+VIA "M1M2_C" xy=(49.445 105.205) orient="R0" bBox=((49.285 105.045) (49.605 105.365)) params=(("layer2Enc" (0.085 0.055))) net="i4"
+VIA "M1M2_C" xy=(127.05 95.53) orient="R0" bBox=((126.89 95.37) (127.21 95.69)) params=(("layer2Enc" (0.085 0.055))) net="i2"
+VIA "M1M2_C" xy=(168.335 43.75) orient="R0" bBox=((168.175 43.59) (168.495 43.91)) params=(("layer2Enc" (0.085 0.055))) net="z"
+VIA "M1M2_C" xy=(162.435 97.625) orient="R0" bBox=((162.275 97.465) (162.595 97.785)) params=(("layer2Enc" (0.085 0.055))) net="vcn"
+VIA "M1M2_C" xy=(162.435 94.89) orient="R0" bBox=((162.275 94.73) (162.595 95.05)) params=(("layer2Enc" (0.085 0.055))) net="vcn"
+VIA "M1M2_C" xy=(48.0 59.615) orient="R0" bBox=((47.84 59.455) (48.16 59.775)) params=(("layer2Enc" (0.085 0.055))) net="net21"
+VIA "M1M2_C" xy=(63.395 39.825) orient="R0" bBox=((63.235 39.665) (63.555 39.985)) params=(("layer2Enc" (0.085 0.055))) net="net12"
+VIA "M1M2_C" xy=(63.395 96.965) orient="R0" bBox=((63.235 96.805) (63.555 97.125)) params=(("layer2Enc" (0.085 0.055))) net="net12"
+VIA "M1M2_C" xy=(32.79 23.15) orient="R0" bBox=((32.63 22.99) (32.95 23.31)) params=(("layer2Enc" (0.085 0.055))) net="y"
+VIA "M1M2_C" xy=(12.36 31.065) orient="R0" bBox=((12.2 30.905) (12.52 31.225)) params=(("layer2Enc" (0.085 0.055))) net="vcp"
+VIA "M1M2_C" xy=(67.795 93.83) orient="R0" bBox=((67.635 93.67) (67.955 93.99)) params=(("layer2Enc" (0.085 0.055))) net="i2"
+VIA "M1M2_C" xy=(67.795 96.625) orient="R0" bBox=((67.635 96.465) (67.955 96.785)) params=(("layer2Enc" (0.085 0.055))) net="i2"
+VIA "nwellTap" xy=(173.0 128.805) orient="R0" bBox=((172.735 128.42) (173.265 129.19)) params=nil net="vdd"
+VIA "nwellTap" xy=(165.0 128.805) orient="R0" bBox=((164.735 128.42) (165.265 129.19)) params=nil net="vdd"
+VIA "nwellTap" xy=(150.0 128.805) orient="R0" bBox=((149.735 128.42) (150.265 129.19)) params=nil net="vdd"
+VIA "nwellTap" xy=(135.0 128.805) orient="R0" bBox=((134.735 128.42) (135.265 129.19)) params=nil net="vdd"
+VIA "nwellTap" xy=(120.0 128.805) orient="R0" bBox=((119.735 128.42) (120.265 129.19)) params=nil net="vdd"
+VIA "nwellTap" xy=(105.0 128.805) orient="R0" bBox=((104.735 128.42) (105.265 129.19)) params=nil net="vdd"
+VIA "nwellTap" xy=(48.0 128.805) orient="R0" bBox=((47.735 128.42) (48.265 129.19)) params=nil net="vdd"
+VIA "nwellTap" xy=(60.0 128.805) orient="R0" bBox=((59.735 128.42) (60.265 129.19)) params=nil net="vdd"
+VIA "nwellTap" xy=(75.0 128.805) orient="R0" bBox=((74.735 128.42) (75.265 129.19)) params=nil net="vdd"
+VIA "nwellTap" xy=(90.0 128.805) orient="R0" bBox=((89.735 128.42) (90.265 129.19)) params=nil net="vdd"
+VIA "L1M1_C" xy=(7.375 105.74) orient="R0" bBox=((7.26 104.49) (7.49 106.99)) params=(("cutRows" 7) ("layer1Enc" (0.03 0.085)) ("layer2Enc" (0.0 0.085))) net="i3"
+VIA "subTap" xy=(62.0 1.92) orient="R0" bBox=((61.79 1.59) (62.21 2.25)) params=nil net="gnd"
+VIA "L1M1_C" xy=(121.45 94.215) orient="R0" bBox=((121.305 94.1) (121.595 94.33)) params=(("layer1Enc" (0.06 0.03)) ("layer2Enc" (0.0 0.03))) net="vin+"
+
+=== SHAPES (589) ===
+SHAPE "rect" "met1":"drawing" bBox=((0.78 130.435) (216.76 132.935)) net="vdd" 
+SHAPE "rect" "met1":"drawing" bBox=((1.02 0.67) (209.945 3.17)) net="gnd" 
+SHAPE "rect" "met1":"drawing" bBox=((5.0 13.895) (7.5 16.395)) net="vin-" 
+SHAPE "rect" "met1":"drawing" bBox=((5.0 21.465) (7.5 23.965)) net="vin+" 
+SHAPE "rect" "met1":"drawing" bBox=((5.0 29.4) (7.5 31.9)) net="vcp" 
+SHAPE "label" "met1":"label" bBox=((66.629 131.387) (67.871 131.975)) net=nil text="vdd" xy=(67.25 131.685)
+SHAPE "rect" "met1":"drawing" bBox=((204.89 45.0) (207.39 47.5)) net="vout" 
+SHAPE "rect" "met1":"drawing" bBox=((5.0 80.095) (7.5 82.595)) net="i1" 
+SHAPE "rect" "met1":"drawing" bBox=((5.0 95.095) (7.5 97.595)) net="i2" 
+SHAPE "rect" "met1":"drawing" bBox=((5.0 104.49) (7.5 106.99)) net="i3" 
+SHAPE "rect" "met1":"drawing" bBox=((5.0 112.3) (7.5 114.8)) net="i4" 
+SHAPE "rect" "met1":"drawing" bBox=((126.1 116.8) (127.9 131.5)) net="vdd" 
+SHAPE "rect" "met1":"drawing" bBox=((62.765 111.225) (64.025 131.41)) net="vdd" 
+SHAPE "rect" "met1":"drawing" bBox=((126.1 116.0) (128.0 117.0)) net="vdd" 
+SHAPE "rect" "met1":"drawing" bBox=((6.945 93.64) (127.125 93.96)) net="i2" 
+SHAPE "rect" "met1":"drawing" bBox=((44.975 106.36) (45.36 106.53)) net="vdd" 
+SHAPE "rect" "met1":"drawing" bBox=((44.975 105.46) (45.14 106.415)) net="vdd" 
+SHAPE "rect" "met1":"drawing" bBox=((116.0 126.8) (117.5 131.5)) net="vdd" 
+SHAPE "rect" "met1":"drawing" bBox=((110.6 126.8) (112.1 131.5)) net="vdd" 
+SHAPE "rect" "met1":"drawing" bBox=((110.6 126.0) (117.6 127.0)) net="vdd" 
+SHAPE "rect" "met1":"drawing" bBox=((45.195 106.215) (45.695 131.9)) net="vdd" 
+SHAPE "label" "met1":"label" bBox=((66.647 1.45) (67.853 2.21)) net=nil text="gnd" xy=(67.25 1.92)
+SHAPE "label" "met1":"label" bBox=((205.401 46.007) (206.879 46.485)) net=nil text="vout" xy=(206.14 46.25)
+SHAPE "label" "met1":"label" bBox=((5.94 113.273) (6.56 113.827)) net=nil text="i4" xy=(6.25 113.55)
+SHAPE "label" "met1":"label" bBox=((5.95 105.455) (6.55 106.017)) net=nil text="i3" xy=(6.25 105.74)
+SHAPE "label" "met1":"label" bBox=((5.957 96.068) (6.543 96.622)) net=nil text="i2" xy=(6.25 96.345)
+SHAPE "label" "met1":"label" bBox=((5.959 81.068) (6.541 81.622)) net=nil text="i1" xy=(6.25 81.345)
+SHAPE "label" "met1":"label" bBox=((5.664 30.275) (6.836 30.847)) net=nil text="vcp" xy=(6.25 30.65)
+SHAPE "label" "met1":"label" bBox=((5.502 22.43) (6.998 22.992)) net=nil text="vin+" xy=(6.25 22.715)
+SHAPE "label" "met1":"label" bBox=((5.593 14.86) (6.907 15.422)) net=nil text="vin-" xy=(6.25 15.145)
+SHAPE "rect" "met1":"drawing" bBox=((53.75 105.425) (53.92 106.45)) net="vdd" 
+SHAPE "rect" "met1":"drawing" bBox=((110.65 125.49) (110.82 126.63)) net="vdd" 
+SHAPE "rect" "met1":"drawing" bBox=((115.825 125.485) (115.99 126.625)) net="vdd" 
+SHAPE "rect" "met1":"drawing" bBox=((126.16 115.72) (126.33 116.415)) net="vdd" 
+SHAPE "rect" "met1":"drawing" bBox=((152.015 115.725) (152.2 116.32)) net="vdd" 
+SHAPE "pathSeg" "poly":"drawing" bBox=((87.665 33.95) (87.815 34.17)) net="x" w=0.15 b=(87.74 34.025) e=(87.74 34.095)
+SHAPE "rect" "met1":"drawing" bBox=((114.305 30.5) (114.445 31.12)) net="x" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((114.3 30.55) (126.6 30.69)) net="x" w=0.14 b=(126.53 30.62) e=(114.37 30.62)
+SHAPE "rect" "met1":"drawing" bBox=((61.04 15.355) (78.49 15.59)) net="gnd" 
+SHAPE "rect" "met1":"drawing" bBox=((85.185 33.99) (88.03 34.13)) net="x" 
+SHAPE "rect" "met2":"drawing" bBox=((89.94 31.01) (90.135 35.115)) net="x" 
+SHAPE "rect" "met1":"drawing" bBox=((105.975 95.765) (107.26 95.975)) net="net11" 
+SHAPE "pathSeg" "met4":"drawing" bBox=((11.485 73.405) (11.81 73.705)) net="net8" w=0.3 b=(11.66 73.555) e=(11.65 73.555)
+SHAPE "pathSeg" "met4":"drawing" bBox=((11.51 73.405) (11.81 73.725)) net="net8" w=0.3 b=(11.66 73.555) e=(11.66 73.56)
+SHAPE "pathSeg" "met4":"drawing" bBox=((11.51 61.785) (11.81 73.705)) net="net8" w=0.3 b=(11.66 61.935) e=(11.66 73.555)
+SHAPE "rect" "met1":"drawing" bBox=((117.385 125.455) (117.545 126.555)) net="vdd" 
+SHAPE "rect" "met1":"drawing" bBox=((102.55 16.275) (120.8 16.495)) net="net1" 
+SHAPE "rect" "met1":"drawing" bBox=((64.03 65.245) (93.075 65.445)) net="net2" 
+SHAPE "rect" "met1":"drawing" bBox=((61.295 20.245) (66.105 20.43)) net="net2" 
+SHAPE "rect" "met2":"drawing" bBox=((64.07 20.035) (64.34 65.44)) net="net2" 
+SHAPE "rect" "met1":"drawing" bBox=((89.75 128.6) (90.25 131.5)) net="vdd" 
+SHAPE "rect" "met1":"drawing" bBox=((50.125 96.255) (50.33 96.47)) net="net2" 
+SHAPE "rect" "met2":"drawing" bBox=((50.11 65.305) (50.34 96.525)) net="net2" 
+SHAPE "rect" "met1":"drawing" bBox=((50.07 65.235) (64.33 65.475)) net="net2" 
+SHAPE "rect" "met1":"drawing" bBox=((168.505 96.28) (168.705 96.55)) net="net3" 
+SHAPE "rect" "met2":"drawing" bBox=((168.495 92.065) (168.69 96.56)) net="net3" 
+SHAPE "rect" "met1":"drawing" bBox=((117.165 126.335) (117.54 126.525)) net="vdd" 
+SHAPE "rect" "met1":"drawing" bBox=((173.395 96.32) (173.6 96.575)) net="net21" 
+SHAPE "rect" "met1":"drawing" bBox=((111.915 23.875) (137.62 24.105)) net="net49" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((162.29 97.555) (167.47 97.695)) net="vcn" w=0.14 b=(167.325 97.625) e=(162.435 97.625)
+SHAPE "pathSeg" "met1":"drawing" bBox=((97.42 22.58) (131.0 22.72)) net="net36" w=0.14 b=(130.855 22.65) e=(97.565 22.65)
+SHAPE "pathSeg" "met1":"drawing" bBox=((130.785 22.255) (132.56 22.395)) net="net36" w=0.14 b=(132.415 22.325) e=(130.855 22.325)
+SHAPE "pathSeg" "met1":"drawing" bBox=((130.785 22.255) (130.925 22.765)) net="net36" w=0.14 b=(130.855 22.325) e=(130.855 22.65)
+SHAPE "pathSeg" "met1":"drawing" bBox=((125.695 21.87) (125.835 22.07)) net="net28" w=0.14 b=(125.765 22.0) e=(125.765 21.985)
+SHAPE "pathSeg" "met1":"drawing" bBox=((89.995 30.995) (90.135 31.175)) net="x" w=0.14 b=(90.065 31.105) e=(90.065 31.065)
+SHAPE "pathSeg" "met1":"drawing" bBox=((107.6 21.93) (125.835 22.07)) net="net28" w=0.14 b=(125.765 22.0) e=(107.745 22.0)
+SHAPE "pathSeg" "li1":"drawing" bBox=((122.15 15.15) (122.32 16.43)) net="net1" w=0.17 b=(122.235 15.235) e=(122.235 16.345)
+SHAPE "pathSeg" "met1":"drawing" bBox=((102.55 16.275) (122.38 16.415)) net="net1" w=0.14 b=(122.235 16.345) e=(102.62 16.345)
+SHAPE "pathSeg" "met1":"drawing" bBox=((85.68 24.455) (87.53 24.595)) net="net9" w=0.14 b=(85.825 24.525) e=(87.385 24.525)
+SHAPE "pathSeg" "met1":"drawing" bBox=((87.24 24.455) (115.73 24.595)) net="net9" w=0.14 b=(87.385 24.525) e=(115.585 24.525)
+SHAPE "rect" "met1":"drawing" bBox=((132.085 96.98) (132.285 97.23)) net="net9" 
+SHAPE "rect" "met2":"drawing" bBox=((132.055 39.74) (132.325 97.255)) net="net9" 
+SHAPE "rect" "met1":"drawing" bBox=((117.045 39.795) (132.36 40.045)) net="net9" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((115.44 27.58) (117.29 27.72)) net="net9" w=0.14 b=(115.585 27.65) e=(117.145 27.65)
+SHAPE "pathSeg" "poly":"drawing" bBox=((111.835 95.86) (111.985 96.075)) net="net12" w=0.15 b=(111.91 96.0) e=(111.91 95.935)
+SHAPE "rect" "urpm":"drawing" bBox=((188.29 12.7) (189.68 37.74)) net=nil 
+SHAPE "rect" "met1":"drawing" bBox=((4.61 34.2) (58.54 34.74)) net="vcn" 
+SHAPE "rect" "met1":"drawing" bBox=((188.7 35.075) (188.885 43.95)) net="z" 
+SHAPE "rect" "met2":"drawing" bBox=((140.88 75.21) (141.07 96.535)) net="net5" 
+SHAPE "rect" "met1":"drawing" bBox=((93.16 63.15) (93.34 63.38)) net="net5" 
+SHAPE "pathSeg" "li1":"drawing" bBox=((142.45 96.125) (142.62 116.125)) net="net5" w=0.17 b=(142.535 116.125) e=(142.535 96.21)
+SHAPE "label" "met1":"label" bBox=((3.799 35.044) (4.991 35.447)) net="vcn" text="vcn" xy=(4.395 35.25)
+SHAPE "rect" "met1":"drawing" bBox=((80.6 25.195) (91.775 25.35)) net="net5" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((79.03 25.215) (80.88 25.355)) net="net5" w=0.14 b=(79.175 25.285) e=(80.735 25.285)
+SHAPE "rect" "met1":"drawing" bBox=((91.575 63.135) (93.35 63.405)) net="net5" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((61.51 19.86) (62.08 20.0)) net="net2" w=0.14 b=(61.935 19.93) e=(61.58 19.93)
+SHAPE "pathSeg" "met1":"drawing" bBox=((61.51 19.86) (61.65 20.4)) net="net2" w=0.14 b=(61.58 19.93) e=(61.58 20.33)
+SHAPE "pathSeg" "met1":"drawing" bBox=((78.485 65.255) (78.625 65.415)) net="net2" w=0.14 b=(78.555 65.345) e=(78.555 65.325)
+SHAPE "pathSeg" "met1":"drawing" bBox=((50.07 65.255) (78.625 65.395)) net="net2" w=0.14 b=(78.555 65.325) e=(50.14 65.325)
+SHAPE "pathSeg" "poly":"drawing" bBox=((61.505 20.2) (61.655 20.405)) net="net2" w=0.15 b=(61.58 20.275) e=(61.58 20.33)
+SHAPE "rect" "met1":"drawing" bBox=((121.305 94.1) (135.665 94.33)) net="vin+" 
+SHAPE "rect" "met1":"drawing" bBox=((86.495 34.925) (90.14 35.12)) net="x" 
+SHAPE "rect" "met2":"drawing" bBox=((86.495 34.005) (86.72 35.125)) net="x" 
+SHAPE "rect" "met1":"drawing" bBox=((3.145 34.0) (5.645 36.5)) net="vcn" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((131.49 30.995) (147.85 31.135)) net="x" w=0.14 b=(147.705 31.065) e=(131.635 31.065)
+SHAPE "rect" "met1":"drawing" bBox=((126.43 29.515) (131.725 29.745)) net="x" 
+SHAPE "rect" "met1":"drawing" bBox=((147.64 15.235) (188.89 15.425)) net="x" 
+SHAPE "rect" "met2":"drawing" bBox=((147.62 15.275) (147.815 97.59)) net="x" 
+SHAPE "rect" "met1":"drawing" bBox=((147.635 97.34) (147.835 97.575)) net="x" 
+SHAPE "rect" "met2":"drawing" bBox=((82.235 23.08) (82.375 34.12)) net="y" 
+SHAPE "pathSeg" "met2":"drawing" bBox=((32.72 22.99) (32.86 84.21)) net="y" w=0.14 b=(32.79 84.025) e=(32.79 23.15)
+SHAPE "rect" "met2":"drawing" bBox=((152.235 90.205) (152.505 96.03)) net="i2" 
+SHAPE "rect" "met2":"drawing" bBox=((137.23 32.495) (137.435 96.555)) net="y" 
+SHAPE "pathSeg" "li1":"drawing" bBox=((188.54 63.66) (189.43 63.83)) net="y" w=0.17 b=(188.625 63.745) e=(189.43 63.745)
+SHAPE "pathSeg" "met1":"drawing" bBox=((137.2 63.675) (188.77 63.815)) net="y" w=0.14 b=(137.36 63.745) e=(188.625 63.745)
+SHAPE "rect" "met1":"drawing" bBox=((136.62 32.51) (137.42 32.69)) net="y" 
+SHAPE "rect" "met1":"drawing" bBox=((137.23 96.315) (137.445 96.565)) net="y" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((121.31 23.08) (136.87 23.22)) net="y" w=0.14 b=(136.725 23.15) e=(121.455 23.15)
+SHAPE "pathSeg" "li1":"drawing" bBox=((138.06 107.115) (138.57 107.285)) net="net69" w=0.17 b=(138.485 107.2) e=(138.145 107.2)
+SHAPE "pathSeg" "met1":"drawing" bBox=((152.73 107.13) (157.41 107.27)) net="net69" w=0.14 b=(157.265 107.2) e=(152.875 107.2)
+SHAPE "pathSeg" "met1":"drawing" bBox=((157.12 107.13) (158.97 107.27)) net="net69" w=0.14 b=(158.825 107.2) e=(157.265 107.2)
+SHAPE "pathSeg" "met1":"drawing" bBox=((138.34 107.13) (153.02 107.27)) net="net69" w=0.14 b=(152.875 107.2) e=(138.485 107.2)
+SHAPE "pathSeg" "met1":"drawing" bBox=((136.44 107.13) (138.63 107.27)) net="net69" w=0.14 b=(138.485 107.2) e=(136.585 107.2)
+SHAPE "pathSeg" "met1":"drawing" bBox=((131.27 107.13) (136.73 107.27)) net="net69" w=0.14 b=(131.415 107.2) e=(136.585 107.2)
+SHAPE "pathSeg" "li1":"drawing" bBox=((132.89 106.04) (136.67 106.21)) net="net69" w=0.17 b=(136.585 106.125) e=(132.975 106.125)
+SHAPE "rect" "met1":"drawing" bBox=((74.75 128.6) (75.25 131.5)) net="vdd" 
+SHAPE "rect" "met2":"drawing" bBox=((157.955 95.305) (158.145 96.19)) net="vin-" 
+SHAPE "rect" "met1":"drawing" bBox=((157.405 95.895) (158.685 96.035)) net="vin-" 
+SHAPE "pathSeg" "li1":"drawing" bBox=((50.055 65.23) (50.225 65.66)) net="net2" w=0.17 b=(50.14 65.315) e=(50.14 65.575)
+SHAPE "rect" "met1":"drawing" bBox=((101.83 93.215) (107.455 93.4)) net="gnd" 
+SHAPE "rect" "met2":"drawing" bBox=((107.26 36.57) (107.41 93.4)) net="gnd" 
+SHAPE "pathSeg" "met2":"drawing" bBox=((67.725 93.67) (67.865 96.785)) net="i2" w=0.14 b=(67.795 93.83) e=(67.795 96.625)
+SHAPE "rect" "met1":"drawing" bBox=((126.385 95.91) (127.665 96.05)) net="i2" 
+SHAPE "rect" "met1":"drawing" bBox=((152.235 95.895) (153.515 96.035)) net="i2" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((125.695 21.93) (127.47 22.07)) net="net28" w=0.14 b=(127.325 22.0) e=(125.765 22.0)
+SHAPE "rect" "met1":"drawing" bBox=((143.205 105.09) (147.02 105.23)) net="net16" 
+SHAPE "pathSeg" "li1":"drawing" bBox=((126.94 105.39) (127.11 116.125)) net="net16" w=0.17 b=(127.025 116.04) e=(127.025 105.475)
+SHAPE "pathSeg" "met1":"drawing" bBox=((146.78 103.925) (148.63 104.065)) net="net16" w=0.14 b=(148.485 103.995) e=(146.925 103.995)
+SHAPE "pathSeg" "met1":"drawing" bBox=((141.61 105.08) (143.415 105.22)) net="net16" w=0.14 b=(141.755 105.15) e=(143.345 105.15)
+SHAPE "pathSeg" "met1":"drawing" bBox=((143.275 105.08) (143.415 105.545)) net="net16" w=0.14 b=(143.345 105.475) e=(143.345 105.15)
+SHAPE "pathSeg" "met1":"drawing" bBox=((120.93 107.13) (122.78 107.27)) net="net16" w=0.14 b=(121.075 107.2) e=(122.635 107.2)
+SHAPE "pathSeg" "met1":"drawing" bBox=((122.49 107.13) (127.17 107.27)) net="net16" w=0.14 b=(122.635 107.2) e=(127.025 107.2)
+SHAPE "rect" "met1":"drawing" bBox=((59.75 128.6) (60.25 131.5)) net="vdd" 
+SHAPE "rect" "met1":"drawing" bBox=((148.515 95.34) (158.15 95.535)) net="vin-" 
+SHAPE "rect" "met2":"drawing" bBox=((106.87 36.57) (107.41 36.72)) net="gnd" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((173.82 95.535) (173.96 95.85)) net="z" w=0.14 b=(173.89 95.78) e=(173.89 95.695)
+SHAPE "pathSeg" "met1":"drawing" bBox=((5.64 17.47) (7.78 18.09)) net="vin-" w=0.62 b=(7.78 17.78) e=(5.95 17.78)
+SHAPE "pathSeg" "met1":"drawing" bBox=((63.235 39.755) (116.51 39.895)) net="net12" w=0.14 b=(116.365 39.825) e=(63.395 39.825)
+SHAPE "pathSeg" "met2":"drawing" bBox=((63.325 39.665) (63.465 80.185)) net="net12" w=0.14 b=(63.395 39.825) e=(63.395 80.0)
+SHAPE "pathSeg" "met4":"drawing" bBox=((31.75 52.765) (32.05 80.165)) net="net12" w=0.3 b=(31.9 52.915) e=(31.9 80.0)
+SHAPE "rect" "met1":"drawing" bBox=((47.75 128.6) (48.25 131.5)) net="vdd" 
+SHAPE "rect" "met1":"drawing" bBox=((103.1 36.48) (174.05 36.715)) net="z" 
+SHAPE "rect" "met1":"drawing" bBox=((7.78 17.475) (142.96 18.09)) net="vin-" 
+SHAPE "rect" "met2":"drawing" bBox=((49.7 75.205) (49.9 95.94)) net="net5" 
+SHAPE "rect" "met1":"drawing" bBox=((49.585 95.855) (50.085 96.03)) net="net5" 
+SHAPE "rect" "met1":"drawing" bBox=((49.73 75.23) (141.085 75.64)) net="net5" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((103.855 103.93) (116.83 104.07)) net="net100" w=0.14 b=(116.685 104.0) e=(104.0 104.0)
+SHAPE "rect" "met2":"drawing" bBox=((64.045 103.505) (104.145 103.725)) net="net100" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((62.47 103.555) (64.32 103.695)) net="net100" w=0.14 b=(62.615 103.625) e=(64.175 103.625)
+SHAPE "rect" "met1":"drawing" bBox=((173.385 96.305) (173.61 96.585)) net="net21" 
+SHAPE "rect" "met2":"drawing" bBox=((103.1 30.4) (103.295 36.695)) net="z" 
+SHAPE "pathSeg" "met4":"drawing" bBox=((31.94 84.575) (32.24 93.295)) net="net3" w=0.3 b=(32.09 84.725) e=(32.09 93.13)
+SHAPE "pathSeg" "poly":"drawing" bBox=((86.115 33.95) (86.265 34.175)) net="x" w=0.15 b=(86.19 34.025) e=(86.19 34.1)
+SHAPE "rect" "met1":"drawing" bBox=((127.72 115.745) (127.9 116.775)) net="vdd" 
+SHAPE "rect" "met2":"drawing" bBox=((106.495 46.165) (106.7 97.435)) net="vout" 
+SHAPE "rect" "met1":"drawing" bBox=((106.5 97.165) (106.7 97.415)) net="vout" 
+SHAPE "pathSeg" "met2":"drawing" bBox=((171.99 97.03) (172.335 97.17)) net="vcp" w=0.14 b=(172.06 97.1) e=(172.205 97.1)
+SHAPE "rect" "met1":"drawing" bBox=((173.75 35.115) (188.87 35.355)) net="z" 
+SHAPE "rect" "met1":"drawing" bBox=((121.755 96.29) (121.965 96.56)) net="i1" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((121.71 106.055) (158.19 106.195)) net="i1" w=0.14 b=(158.045 106.125) e=(121.855 106.125)
+SHAPE "rect" "met1":"drawing" bBox=((109.5 2.0) (111.5 14.5)) net="gnd" 
+SHAPE "rect" "met1":"drawing" bBox=((96.925 30.23) (103.295 30.37)) net="z" 
+SHAPE "rect" "met1":"drawing" bBox=((172.095 96.99) (172.305 97.215)) net="vcp" 
+SHAPE "rect" "met2":"drawing" bBox=((171.975 32.07) (172.115 97.24)) net="vcp" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((5.0 112.3) (41.305 112.44)) net="i4" w=0.14 b=(5.07 112.37) e=(41.175 112.37)
+SHAPE "rect" "met1":"drawing" bBox=((49.355 105.065) (49.555 105.33)) net="i4" 
+SHAPE "rect" "met2":"drawing" bBox=((49.35 105.11) (49.535 112.485)) net="i4" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((49.3 101.055) (58.37 101.195)) net="i4" w=0.14 b=(58.225 101.125) e=(49.445 101.125)
+SHAPE "rect" "met2":"drawing" bBox=((142.2 17.475) (142.93 96.025)) net="vin-" 
+SHAPE "rect" "met1":"drawing" bBox=((61.04 14.835) (61.235 15.565)) net="gnd" 
+SHAPE "rect" "met1":"drawing" bBox=((141.89 95.825) (148.365 96.03)) net="vin-" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((54.495 96.61) (55.065 96.75)) net="net4" w=0.14 b=(54.64 96.68) e=(54.995 96.68)
+SHAPE "rect" "met1":"drawing" bBox=((45.725 94.665) (45.95 96.465)) net="net11" 
+SHAPE "rect" "met1":"drawing" bBox=((62.195 26.81) (74.98 27.165)) net="net4" 
+SHAPE "rect" "met1":"drawing" bBox=((82.965 93.205) (102.065 93.375)) net="gnd" 
+SHAPE "rect" "met2":"drawing" bBox=((67.895 23.5) (68.2 62.135)) net="i3" 
+SHAPE "rect" "met2":"drawing" bBox=((136.63 30.16) (136.815 32.69)) net="y" 
+SHAPE "rect" "met1":"drawing" bBox=((67.89 23.505) (69.85 23.765)) net="i3" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((69.63 20.08) (74.23 20.22)) net="i3" w=0.14 b=(74.085 20.15) e=(69.775 20.15)
+SHAPE "rect" "met1":"drawing" bBox=((91.6 64.48) (91.79 64.725)) net="net5" 
+SHAPE "rect" "met2":"drawing" bBox=((91.545 64.5) (91.76 75.64)) net="net5" 
+SHAPE "rect" "met1":"drawing" bBox=((79.07 31.55) (80.83 31.78)) net="net5" 
+SHAPE "rect" "met1":"drawing" bBox=((69.915 25.23) (70.415 25.37)) net="net6" 
+SHAPE "rect" "met2":"drawing" bBox=((70.12 25.3) (70.385 88.195)) net="net6" 
+SHAPE "rect" "met2":"drawing" bBox=((108.73 87.715) (109.115 111.195)) net="net6" 
+SHAPE "rect" "met1":"drawing" bBox=((70.12 87.715) (109.11 88.21)) net="net6" 
+SHAPE "rect" "met2":"drawing" bBox=((160.41 62.145) (160.795 96.78)) net="net8" 
+SHAPE "rect" "met1":"drawing" bBox=((115.725 40.245) (117.005 40.385)) net="net8" 
+SHAPE "rect" "met2":"drawing" bBox=((116.19 40.245) (116.36 73.85)) net="net8" 
+SHAPE "rect" "met1":"drawing" bBox=((116.135 62.15) (160.78 62.6)) net="net8" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((54.175 94.695) (54.315 96.02)) net="net11" w=0.14 b=(54.245 95.95) e=(54.245 94.765)
+SHAPE "pathSeg" "met1":"drawing" bBox=((64.64 95.54) (64.78 96.03)) net="net21" w=0.14 b=(64.71 95.61) e=(64.71 95.96)
+SHAPE "pathSeg" "met1":"drawing" bBox=((5.0 105.67) (18.015 105.81)) net="i3" w=0.14 b=(5.07 105.74) e=(17.945 105.74)
+SHAPE "pathSeg" "met1":"drawing" bBox=((45.36 95.84) (45.5 96.015)) net="net11" w=0.14 b=(45.43 95.91) e=(45.43 95.945)
+SHAPE "pathSeg" "met1":"drawing" bBox=((45.36 95.875) (45.95 96.015)) net="net11" w=0.14 b=(45.43 95.945) e=(45.88 95.945)
+SHAPE "rect" "met2":"drawing" bBox=((105.975 78.895) (106.265 95.975)) net="net11" 
+SHAPE "pathSeg" "poly":"drawing" bBox=((45.37 95.835) (45.52 96.08)) net="net11" w=0.15 b=(45.445 96.005) e=(45.445 95.91)
+SHAPE "pathSeg" "poly":"drawing" bBox=((54.17 95.875) (54.32 96.075)) net="net11" w=0.15 b=(54.245 96.0) e=(54.245 95.95)
+SHAPE "pathSeg" "poly":"drawing" bBox=((45.355 95.835) (45.52 95.985)) net="net11" w=0.15 b=(45.445 95.91) e=(45.43 95.91)
+SHAPE "rect" "met1":"drawing" bBox=((116.045 95.91) (117.325 96.05)) net="net12" 
+SHAPE "rect" "met1":"drawing" bBox=((103.315 14.87) (103.53 15.79)) net="gnd" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((113.975 30.995) (114.115 31.145)) net="x" w=0.14 b=(114.045 31.075) e=(114.045 31.065)
+SHAPE "rect" "met2":"drawing" bBox=((66.085 59.525) (66.225 92.455)) net="net21" 
+SHAPE "rect" "met1":"drawing" bBox=((63.33 95.185) (116.19 95.325)) net="net12" 
+SHAPE "rect" "met2":"drawing" bBox=((106.835 34.39) (107.035 36.71)) net="gnd" 
+SHAPE "rect" "met1":"drawing" bBox=((121.34 95.885) (122.395 96.025)) net="vin+" 
+SHAPE "rect" "met2":"drawing" bBox=((121.305 64.415) (121.595 96.09)) net="vin+" 
+SHAPE "rect" "met1":"drawing" bBox=((61.0 2.0) (63.0 14.5)) net="gnd" 
+SHAPE "rect" "met2":"drawing" bBox=((22.075 22.625) (22.55 64.755)) net="vin+" 
+SHAPE "rect" "met1":"drawing" bBox=((6.985 22.615) (22.555 23.07)) net="vin+" 
+SHAPE "rect" "met1":"drawing" bBox=((58.365 95.91) (58.865 96.05)) net="vcn" 
+SHAPE "rect" "met2":"drawing" bBox=((58.02 33.755) (58.5 96.1)) net="vcn" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((120.995 94.82) (162.595 94.96)) net="vcn" w=0.14 b=(121.065 94.89) e=(162.435 94.89)
+SHAPE "pathSeg" "met2":"drawing" bBox=((162.365 94.73) (162.505 97.785)) net="vcn" w=0.14 b=(162.435 94.89) e=(162.435 97.625)
+SHAPE "rect" "met2":"drawing" bBox=((58.885 24.96) (59.115 96.855)) net="net7" 
+SHAPE "rect" "met1":"drawing" bBox=((58.91 96.615) (59.05 96.84)) net="net7" 
+SHAPE "rect" "met1":"drawing" bBox=((66.14 19.725) (66.34 19.985)) net="net7" 
+SHAPE "rect" "met2":"drawing" bBox=((66.15 19.725) (66.325 25.1)) net="net7" 
+SHAPE "rect" "met1":"drawing" bBox=((58.88 24.955) (66.34 25.14)) net="net7" 
+SHAPE "rect" "met1":"drawing" bBox=((106.86 14.805) (107.07 15.585)) net="gnd" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((120.995 94.465) (121.135 94.96)) net="vcn" w=0.14 b=(121.065 94.535) e=(121.065 94.89)
+SHAPE "pathSeg" "poly":"drawing" bBox=((58.54 95.88) (58.69 96.075)) net="vcn" w=0.15 b=(58.615 96.0) e=(58.615 95.955)
+SHAPE "rect" "met1":"drawing" bBox=((160.465 96.535) (163.875 96.815)) net="net8" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((160.54 96.52) (160.68 96.78)) net="net8" w=0.14 b=(160.61 96.68) e=(160.61 96.71)
+SHAPE "rect" "met2":"drawing" bBox=((70.48 24.46) (71.825 24.755)) net="net11" 
+SHAPE "rect" "met1":"drawing" bBox=((162.575 95.855) (168.465 95.995)) net="z" 
+SHAPE "pathSeg" "poly":"drawing" bBox=((49.715 95.88) (49.865 96.075)) net="net5" w=0.15 b=(49.79 96.0) e=(49.79 95.955)
+SHAPE "rect" "met1":"drawing" bBox=((140.885 96.325) (142.66 96.53)) net="net5" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((120.03 94.365) (120.17 94.605)) net="vcn" w=0.14 b=(120.1 94.525) e=(120.1 94.535)
+SHAPE "pathSeg" "poly":"drawing" bBox=((126.89 31.2) (127.04 31.435)) net="vcn" w=0.15 b=(126.965 31.275) e=(126.965 31.36)
+SHAPE "pathSeg" "poly":"drawing" bBox=((137.04 31.315) (137.225 31.465)) net="vcn" w=0.15 b=(137.115 31.39) e=(137.15 31.39)
+SHAPE "pathSeg" "poly":"drawing" bBox=((131.92 31.2) (132.07 31.435)) net="vcn" w=0.15 b=(131.995 31.275) e=(131.995 31.36)
+SHAPE "pathSeg" "met1":"drawing" bBox=((120.03 94.465) (121.135 94.605)) net="vcn" w=0.14 b=(120.1 94.535) e=(121.065 94.535)
+SHAPE "pathSeg" "poly":"drawing" bBox=((137.04 31.2) (137.19 31.465)) net="vcn" w=0.15 b=(137.115 31.275) e=(137.115 31.39)
+SHAPE "pathSeg" "met1":"drawing" bBox=((110.875 95.57) (112.44 95.71)) net="net12" w=0.14 b=(110.945 95.64) e=(112.37 95.64)
+SHAPE "pathSeg" "met1":"drawing" bBox=((112.3 95.29) (112.44 95.71)) net="net12" w=0.14 b=(112.37 95.64) e=(112.37 95.36)
+SHAPE "rect" "met2":"drawing" bBox=((65.475 91.625) (65.69 95.335)) net="net12" 
+SHAPE "pathSeg" "met2":"drawing" bBox=((63.325 91.61) (65.725 91.75)) net="net12" w=0.14 b=(65.595 91.68) e=(63.395 91.68)
+SHAPE "pathSeg" "poly":"drawing" bBox=((136.26 31.305) (136.465 31.455)) net="vcn" w=0.15 b=(136.335 31.38) e=(136.39 31.38)
+SHAPE "pathSeg" "met1":"drawing" bBox=((86.605 96.28) (86.745 96.485)) net="i2" w=0.14 b=(86.675 96.37) e=(86.675 96.35)
+SHAPE "pathSeg" "met1":"drawing" bBox=((105.695 111.055) (107.27 111.195)) net="net6" w=0.14 b=(107.125 111.125) e=(105.84 111.125)
+SHAPE "rect" "met1":"drawing" bBox=((82.99 96.615) (83.16 96.875)) net="gnd" 
+SHAPE "rect" "met2":"drawing" bBox=((71.515 24.45) (71.82 79.295)) net="net11" 
+SHAPE "rect" "met1":"drawing" bBox=((45.72 94.695) (54.535 94.95)) net="net11" 
+SHAPE "rect" "met1":"drawing" bBox=((53.925 78.91) (106.26 79.29)) net="net11" 
+SHAPE "pathSeg" "li1":"drawing" bBox=((107.04 111.04) (107.485 111.21)) net="net6" w=0.17 b=(107.4 111.125) e=(107.125 111.125)
+SHAPE "pathSeg" "met1":"drawing" bBox=((106.98 111.055) (108.98 111.195)) net="net6" w=0.14 b=(108.91 111.125) e=(107.125 111.125)
+SHAPE "pathSeg" "poly":"drawing" bBox=((69.96 25.2) (70.11 25.405)) net="net6" w=0.15 b=(70.035 25.275) e=(70.035 25.33)
+SHAPE "pathSeg" "met1":"drawing" bBox=((108.84 110.95) (108.98 111.195)) net="net6" w=0.14 b=(108.91 111.11) e=(108.91 111.125)
+SHAPE "pathSeg" "met1":"drawing" bBox=((108.84 111.055) (111.66 111.195)) net="net6" w=0.14 b=(111.515 111.125) e=(108.91 111.125)
+SHAPE "pathSeg" "met1":"drawing" bBox=((86.605 96.28) (86.81 96.42)) net="i2" w=0.14 b=(86.675 96.35) e=(86.68 96.35)
+SHAPE "pathSeg" "met1":"drawing" bBox=((54.925 95.565) (55.065 96.75)) net="net4" w=0.14 b=(54.995 96.68) e=(54.995 95.635)
+SHAPE "rect" "met2":"drawing" bBox=((53.955 78.895) (54.54 94.935)) net="net11" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((91.585 34.17) (93.4 34.31)) net="net5" w=0.14 b=(93.255 34.24) e=(91.7 34.24)
+SHAPE "pathSeg" "met1":"drawing" bBox=((17.875 105.55) (18.015 105.81)) net="i3" w=0.14 b=(17.945 105.71) e=(17.945 105.74)
+SHAPE "rect" "met1":"drawing" bBox=((70.47 24.465) (70.66 24.71)) net="net11" 
+SHAPE "pathSeg" "poly":"drawing" bBox=((126.055 31.29) (126.23 31.44)) net="vcn" w=0.15 b=(126.155 31.365) e=(126.13 31.365)
+SHAPE "pathSeg" "poly":"drawing" bBox=((136.26 31.2) (136.41 31.455)) net="vcn" w=0.15 b=(136.335 31.275) e=(136.335 31.38)
+SHAPE "pathSeg" "met1":"drawing" bBox=((85.34 33.99) (85.48 34.2)) net="x" w=0.14 b=(85.41 34.13) e=(85.41 34.06)
+SHAPE "rect" "met1":"drawing" bBox=((112.215 125.785) (112.38 126.795)) net="vdd" 
+SHAPE "pathSeg" "poly":"drawing" bBox=((126.08 31.2) (126.23 31.44)) net="vcn" w=0.15 b=(126.155 31.275) e=(126.155 31.365)
+SHAPE "rect" "met2":"drawing" bBox=((120.01 31.245) (120.215 94.595)) net="vcn" 
+SHAPE "pathSeg" "poly":"drawing" bBox=((131.17 31.3) (131.325 31.45)) net="vcn" w=0.15 b=(131.245 31.375) e=(131.25 31.375)
+SHAPE "rect" "met1":"drawing" bBox=((120.005 31.235) (137.37 31.435)) net="vcn" 
+SHAPE "rect" "met1":"drawing" bBox=((153.56 115.65) (153.735 116.525)) net="vdd" 
+SHAPE "pathSeg" "poly":"drawing" bBox=((131.17 31.2) (131.32 31.45)) net="vcn" w=0.15 b=(131.245 31.275) e=(131.245 31.375)
+SHAPE "rect" "met1":"drawing" bBox=((65.355 14.795) (65.57 15.565)) net="gnd" 
+SHAPE "rect" "met1":"drawing" bBox=((53.975 94.675) (54.515 96.03)) net="net11" 
+SHAPE "rect" "met1":"drawing" bBox=((61.04 14.825) (61.565 14.965)) net="gnd" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((54.925 95.565) (62.46 95.705)) net="net4" w=0.14 b=(54.995 95.635) e=(62.33 95.635)
+SHAPE "rect" "met1":"drawing" bBox=((78.28 15.025) (78.495 15.81)) net="gnd" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((5.64 16.395) (6.26 18.09)) net="vin-" w=0.62 b=(5.95 17.78) e=(5.95 16.395)
+SHAPE "rect" "met2":"drawing" bBox=((86.535 90.275) (86.8 96.39)) net="i2" 
+SHAPE "rect" "met1":"drawing" bBox=((86.105 90.275) (152.505 90.535)) net="i2" 
+SHAPE "rect" "met1":"drawing" bBox=((79.84 14.925) (80.075 15.765)) net="gnd" 
+SHAPE "rect" "met1":"drawing" bBox=((86.5 14.8) (86.72 15.815)) net="gnd" 
+SHAPE "rect" "met2":"drawing" bBox=((75.31 82.37) (75.54 96.02)) net="i1" 
+SHAPE "pathSeg" "poly":"drawing" bBox=((142.13 95.86) (142.28 96.075)) net="vin-" w=0.15 b=(142.205 95.935) e=(142.205 96.0)
+SHAPE "rect" "met2":"drawing" bBox=((173.39 59.485) (173.58 96.58)) net="net21" 
+SHAPE "rect" "met1":"drawing" bBox=((101.745 14.83) (101.975 15.78)) net="gnd" 
+SHAPE "rect" "met1":"drawing" bBox=((136.61 30.125) (136.835 30.375)) net="y" 
+SHAPE "rect" "met1":"drawing" bBox=((62.75 95.895) (64.75 96.035)) net="net21" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((70.195 25.245) (70.335 25.57)) net="net6" w=0.14 b=(70.265 25.315) e=(70.265 25.41)
+SHAPE "pathSeg" "poly":"drawing" bBox=((167.88 95.87) (168.03 96.075)) net="z" w=0.15 b=(167.955 96.0) e=(167.955 95.945)
+SHAPE "rect" "met2":"drawing" bBox=((167.84 36.45) (168.065 96.08)) net="z" 
+SHAPE "rect" "met2":"drawing" bBox=((173.8 35.11) (173.98 95.94)) net="z" 
+SHAPE "rect" "met1":"drawing" bBox=((167.84 95.84) (168.07 96.085)) net="z" 
+SHAPE "pathSeg" "poly":"drawing" bBox=((106.99 95.81) (107.14 96.015)) net="net11" w=0.15 b=(107.065 95.94) e=(107.065 95.885)
+SHAPE "rect" "met2":"drawing" bBox=((17.685 61.44) (18.105 105.85)) net="i3" 
+SHAPE "rect" "met1":"drawing" bBox=((17.68 61.44) (68.2 62.135)) net="i3" 
+SHAPE "rect" "met2":"drawing" bBox=((74.38 25.245) (74.52 32.18)) net="vcp" 
+SHAPE "rect" "met3":"drawing" bBox=((64.5 93.8) (173.7 94.2)) net="net21" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((188.7 43.68) (188.84 43.95)) net="z" w=0.14 b=(188.77 43.88) e=(188.77 43.75)
+SHAPE "rect" "met1":"drawing" bBox=((96.685 14.91) (96.88 15.785)) net="gnd" 
+SHAPE "pathSeg" "poly":"drawing" bBox=((111.605 35.2) (111.755 35.41)) net="x" w=0.15 b=(111.68 35.275) e=(111.68 35.335)
+SHAPE "rect" "met1":"drawing" bBox=((116.07 95.24) (116.67 95.39)) net="net12" 
+SHAPE "rect" "met2":"drawing" bBox=((113.965 30.995) (114.125 35.37)) net="x" 
+SHAPE "pathSeg" "met2":"drawing" bBox=((64.64 95.89) (66.215 96.03)) net="net21" w=0.14 b=(64.71 95.96) e=(66.145 95.96)
+SHAPE "rect" "met1":"drawing" bBox=((111.415 35.235) (114.125 35.375)) net="x" 
+SHAPE "rect" "met1":"drawing" bBox=((88.07 14.945) (88.285 15.815)) net="gnd" 
+SHAPE "rect" "met1":"drawing" bBox=((107.105 35.235) (109.065 35.375)) net="y" 
+SHAPE "rect" "met1":"drawing" bBox=((74.77 24.475) (74.975 24.735)) net="net4" 
+SHAPE "rect" "met1":"drawing" bBox=((106.83 34.39) (111.37 34.67)) net="gnd" 
+SHAPE "rect" "met1":"drawing" bBox=((103.875 103.505) (104.15 104.085)) net="net100" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((75.345 82.455) (75.485 82.695)) net="i1" w=0.14 b=(75.415 82.535) e=(75.415 82.525)
+SHAPE "pathSeg" "met1":"drawing" bBox=((5.0 82.455) (75.485 82.595)) net="i1" w=0.14 b=(5.07 82.525) e=(75.415 82.525)
+SHAPE "pathSeg" "met1":"drawing" bBox=((74.375 31.945) (74.515 32.18)) net="vcp" w=0.14 b=(74.445 32.105) e=(74.445 32.11)
+SHAPE "rect" "met2":"drawing" bBox=((74.735 24.465) (74.99 27.205)) net="net4" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((57.995 94.465) (58.45 94.605)) net="vcn" w=0.14 b=(58.11 94.535) e=(58.32 94.535)
+SHAPE "pathSeg" "met1":"drawing" bBox=((66.06 59.545) (66.2 59.78)) net="net21" w=0.14 b=(66.13 59.615) e=(66.13 59.62)
+SHAPE "pathSeg" "met2":"drawing" bBox=((66.075 92.34) (66.215 93.29)) net="net21" w=0.14 b=(66.145 93.105) e=(66.145 92.41)
+SHAPE "pathSeg" "met2":"drawing" bBox=((66.075 92.34) (66.225 92.48)) net="net21" w=0.14 b=(66.145 92.41) e=(66.155 92.41)
+SHAPE "pathSeg" "met2":"drawing" bBox=((63.325 79.815) (63.465 91.75)) net="net12" w=0.14 b=(63.395 80.0) e=(63.395 91.68)
+SHAPE "rect" "met1":"drawing" bBox=((98.235 14.865) (98.465 15.79)) net="gnd" 
+SHAPE "rect" "met1":"drawing" bBox=((74.22 25.245) (74.725 25.385)) net="vcp" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((27.325 32.04) (74.515 32.18)) net="vcp" w=0.14 b=(27.395 32.11) e=(74.445 32.11)
+SHAPE "pathSeg" "met1":"drawing" bBox=((168.175 43.68) (188.84 43.82)) net="z" w=0.14 b=(188.77 43.75) e=(168.335 43.75)
+SHAPE "pathSeg" "met2":"drawing" bBox=((167.84 43.68) (168.465 43.82)) net="z" w=0.14 b=(168.335 43.75) e=(167.91 43.75)
+SHAPE "rect" "met1":"drawing" bBox=((84.925 14.91) (85.135 15.795)) net="gnd" 
+SHAPE "rect" "met1":"drawing" bBox=((53.5 105.4) (54.5 131.5)) net="vdd" 
+SHAPE "rect" "met1":"drawing" bBox=((81.405 14.88) (81.635 15.77)) net="gnd" 
+SHAPE "rect" "met1":"drawing" bBox=((6.945 93.62) (7.365 95.47)) net="i2" 
+SHAPE "rect" "met1":"drawing" bBox=((61.0 14.4) (137.44 15.1)) net="gnd" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((5.0 29.4) (27.465 29.54)) net="vcp" w=0.14 b=(5.07 29.47) e=(27.395 29.47)
+SHAPE "pathSeg" "poly":"drawing" bBox=((85.335 34.055) (85.51 34.205)) net="x" w=0.15 b=(85.435 34.13) e=(85.41 34.13)
+SHAPE "pathSeg" "poly":"drawing" bBox=((85.36 33.95) (85.51 34.205)) net="x" w=0.15 b=(85.435 34.025) e=(85.435 34.13)
+SHAPE "rect" "met2":"drawing" bBox=((82.965 93.22) (83.145 96.93)) net="gnd" 
+SHAPE "pathSeg" "met2":"drawing" bBox=((63.325 91.61) (63.465 97.125)) net="net12" w=0.14 b=(63.395 91.68) e=(63.395 96.965)
+SHAPE "pathSeg" "met1":"drawing" bBox=((58.19 94.465) (120.17 94.605)) net="vcn" w=0.14 b=(58.32 94.535) e=(120.1 94.535)
+SHAPE "pathSeg" "met1":"drawing" bBox=((126.98 95.4) (127.12 96.015)) net="i2" w=0.14 b=(127.05 95.945) e=(127.05 95.53)
+SHAPE "pathSeg" "met2":"drawing" bBox=((126.98 90.25) (127.12 95.69)) net="i2" w=0.14 b=(127.05 95.53) e=(127.05 90.41)
+SHAPE "rect" "poly":"drawing" bBox=((120.96 31.205) (121.16 31.295)) net="vcn" 
+SHAPE "rect" "poly":"drawing" bBox=((121.785 31.205) (121.95 31.305)) net="vcn" 
+SHAPE "pathSeg" "poly":"drawing" bBox=((126.535 95.86) (126.685 96.075)) net="i2" w=0.15 b=(126.61 96.0) e=(126.61 95.935)
+SHAPE "rect" "met2":"drawing" bBox=((62.21 26.785) (62.555 95.795)) net="net4" 
+SHAPE "rect" "met2":"drawing" bBox=((41.105 112.265) (49.535 112.44)) net="i4" 
+SHAPE "rect" "met2":"drawing" bBox=((101.84 93.215) (102.065 96.52)) net="gnd" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((89.995 30.995) (114.115 31.135)) net="x" w=0.14 b=(90.065 31.065) e=(114.045 31.065)
+SHAPE "rect" "met1":"drawing" bBox=((101.84 96.26) (102.06 96.525)) net="gnd" 
+SHAPE "pathSeg" "poly":"drawing" bBox=((62.945 95.85) (63.095 96.075)) net="net21" w=0.15 b=(63.02 96.0) e=(63.02 95.925)
+SHAPE "pathSeg" "met1":"drawing" bBox=((86.605 96.31) (86.75 96.45)) net="i2" w=0.14 b=(86.675 96.38) e=(86.68 96.38)
+SHAPE "pathSeg" "met1":"drawing" bBox=((113.975 30.995) (131.78 31.135)) net="x" w=0.14 b=(114.045 31.065) e=(131.635 31.065)
+SHAPE "rect" "met1":"drawing" bBox=((78.54 33.985) (82.375 34.125)) net="y" 
+SHAPE "pathSeg" "li1":"drawing" bBox=((131.55 15.15) (131.72 29.695)) net="x" w=0.17 b=(131.635 29.61) e=(131.635 15.15)
+SHAPE "rect" "met1":"drawing" bBox=((111.145 14.905) (111.37 15.56)) net="gnd" 
+SHAPE "pathSeg" "met2":"drawing" bBox=((49.375 105.39) (49.515 109.025)) net="i4" w=0.14 b=(49.445 105.55) e=(49.445 108.955)
+SHAPE "pathSeg" "met2":"drawing" bBox=((49.375 108.885) (49.515 112.425)) net="i4" w=0.14 b=(49.445 108.955) e=(49.445 112.355)
+SHAPE "pathSeg" "met2":"drawing" bBox=((45.25 112.285) (49.515 112.425)) net="i4" w=0.14 b=(49.445 112.355) e=(45.32 112.355)
+SHAPE "pathSeg" "met1":"drawing" bBox=((86.61 96.3) (86.75 96.45)) net="i2" w=0.14 b=(86.68 96.38) e=(86.68 96.37)
+SHAPE "rect" "met1":"drawing" bBox=((106.845 34.39) (107.05 34.655)) net="gnd" 
+SHAPE "rect" "met1":"drawing" bBox=((78.275 15.6) (111.375 15.81)) net="gnd" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((47.84 59.545) (66.2 59.685)) net="net21" w=0.14 b=(48.0 59.615) e=(66.13 59.615)
+SHAPE "pathSeg" "poly":"drawing" bBox=((127.345 95.865) (127.495 96.075)) net="i2" w=0.15 b=(127.42 96.0) e=(127.42 95.94)
+SHAPE "rect" "met2":"drawing" bBox=((108.88 23.065) (109.06 35.38)) net="y" 
+SHAPE "pathSeg" "poly":"drawing" bBox=((106.19 95.81) (106.34 96.015)) net="net11" w=0.15 b=(106.265 95.94) e=(106.265 95.885)
+SHAPE "pathSeg" "poly":"drawing" bBox=((111.105 95.875) (111.255 96.075)) net="net12" w=0.15 b=(111.18 96.0) e=(111.18 95.95)
+SHAPE "pathSeg" "met1":"drawing" bBox=((17.875 105.67) (18.125 105.81)) net="i3" w=0.14 b=(17.945 105.74) e=(17.98 105.74)
+SHAPE "pathSeg" "met1":"drawing" bBox=((86.605 96.255) (86.745 96.45)) net="i2" w=0.14 b=(86.675 96.37) e=(86.675 96.38)
+SHAPE "rect" "met1":"drawing" bBox=((45.195 95.875) (45.98 96.03)) net="net11" 
+SHAPE "rect" "met1":"drawing" bBox=((94.15 95.59) (104.365 95.87)) net="i1" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((173.395 59.545) (173.535 59.785)) net="net21" w=0.14 b=(173.465 59.625) e=(173.465 59.615)
+SHAPE "pathSeg" "met1":"drawing" bBox=((66.06 59.545) (173.535 59.685)) net="net21" w=0.14 b=(173.465 59.615) e=(66.13 59.615)
+SHAPE "rect" "met2":"drawing" bBox=((135.315 94.08) (135.665 96.015)) net="vin+" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((143.13 105.405) (143.415 105.545)) net="net16" w=0.14 b=(143.275 105.475) e=(143.345 105.475)
+SHAPE "rect" "met2":"drawing" bBox=((121.76 82.44) (121.94 96.535)) net="i1" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((92.33 46.18) (106.66 46.32)) net="vout" w=0.14 b=(106.59 46.25) e=(92.475 46.25)
+SHAPE "pathSeg" "met1":"drawing" bBox=((106.52 46.18) (106.66 46.43)) net="vout" w=0.14 b=(106.59 46.27) e=(106.59 46.25)
+SHAPE "pathSeg" "met1":"drawing" bBox=((106.52 46.18) (207.39 46.32)) net="vout" w=0.14 b=(207.32 46.25) e=(106.59 46.25)
+SHAPE "pathSeg" "met1":"drawing" bBox=((75.345 82.455) (122.01 82.595)) net="i1" w=0.14 b=(121.88 82.525) e=(75.415 82.525)
+SHAPE "pathSeg" "met1":"drawing" bBox=((126.46 29.56) (126.6 30.69)) net="x" w=0.14 b=(126.53 29.63) e=(126.53 30.62)
+SHAPE "pathSeg" "li1":"drawing" bBox=((131.55 29.61) (131.72 31.07)) net="x" w=0.17 b=(131.635 30.985) e=(131.635 29.61)
+SHAPE "pathSeg" "poly":"drawing" bBox=((86.92 33.95) (87.07 34.17)) net="x" w=0.15 b=(86.995 34.025) e=(86.995 34.095)
+SHAPE "pathSeg" "met1":"drawing" bBox=((64.105 103.46) (64.245 103.74)) net="net100" w=0.14 b=(64.175 103.62) e=(64.175 103.625)
+SHAPE "pathSeg" "met1":"drawing" bBox=((126.88 105.405) (143.42 105.545)) net="net16" w=0.14 b=(127.025 105.475) e=(143.275 105.475)
+SHAPE "rect" "met1":"drawing" bBox=((131.565 95.705) (138.02 96.035)) net="vin+" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((74.375 32.04) (172.15 32.18)) net="vcp" w=0.14 b=(171.99 32.11) e=(74.445 32.11)
+SHAPE "pathSeg" "poly":"drawing" bBox=((78.745 33.95) (78.895 34.15)) net="y" w=0.15 b=(78.82 34.025) e=(78.82 34.075)
+SHAPE "pathSeg" "poly":"drawing" bBox=((81.03 33.95) (81.18 34.155)) net="y" w=0.15 b=(81.105 34.025) e=(81.105 34.08)
+SHAPE "pathSeg" "poly":"drawing" bBox=((80.26 33.95) (80.41 34.14)) net="y" w=0.15 b=(80.335 34.025) e=(80.335 34.065)
+SHAPE "pathSeg" "poly":"drawing" bBox=((79.475 33.95) (79.625 34.155)) net="y" w=0.15 b=(79.55 34.025) e=(79.55 34.08)
+SHAPE "pathSeg" "met1":"drawing" bBox=((82.23 23.08) (82.37 23.32)) net="y" w=0.14 b=(82.3 23.16) e=(82.3 23.15)
+SHAPE "pathSeg" "met1":"drawing" bBox=((32.63 23.08) (82.37 23.22)) net="y" w=0.14 b=(32.79 23.15) e=(82.3 23.15)
+SHAPE "rect" "met1":"drawing" bBox=((152.0 116.8) (153.8 131.5)) net="vdd" 
+SHAPE "pathSeg" "poly":"drawing" bBox=((157.56 95.845) (157.71 96.075)) net="vin-" w=0.15 b=(157.635 96.0) e=(157.635 95.92)
+SHAPE "pathSeg" "poly":"drawing" bBox=((158.415 95.845) (158.565 96.075)) net="vin-" w=0.15 b=(158.49 96.0) e=(158.49 95.92)
+SHAPE "pathSeg" "poly":"drawing" bBox=((147.24 95.85) (147.39 96.075)) net="vin-" w=0.15 b=(147.315 96.0) e=(147.315 95.925)
+SHAPE "pathSeg" "poly":"drawing" bBox=((147.845 95.975) (148.345 96.125)) net="vin-" w=0.15 b=(147.845 96.05) e=(148.27 96.05)
+SHAPE "pathSeg" "poly":"drawing" bBox=((148.195 95.845) (148.345 96.125)) net="vin-" w=0.15 b=(148.27 96.05) e=(148.27 95.92)
+SHAPE "pathSeg" "poly":"drawing" bBox=((136.9 95.835) (137.05 96.08)) net="vin+" w=0.15 b=(136.975 96.005) e=(136.975 95.91)
+SHAPE "pathSeg" "poly":"drawing" bBox=((136.875 95.835) (137.05 95.985)) net="vin+" w=0.15 b=(136.975 95.91) e=(136.95 95.91)
+SHAPE "pathSeg" "poly":"drawing" bBox=((137.68 95.835) (137.83 96.08)) net="vin+" w=0.15 b=(137.755 96.005) e=(137.755 95.91)
+SHAPE "pathSeg" "poly":"drawing" bBox=((137.68 95.835) (137.845 95.985)) net="vin+" w=0.15 b=(137.755 95.91) e=(137.77 95.91)
+SHAPE "pathSeg" "poly":"drawing" bBox=((131.76 95.85) (131.91 96.075)) net="vin+" w=0.15 b=(131.835 96.0) e=(131.835 95.925)
+SHAPE "pathSeg" "poly":"drawing" bBox=((132.48 95.85) (132.63 96.075)) net="vin+" w=0.15 b=(132.555 96.0) e=(132.555 95.925)
+SHAPE "pathSeg" "poly":"drawing" bBox=((148.02 95.845) (148.17 96.08)) net="vin-" w=0.15 b=(148.095 96.005) e=(148.095 95.92)
+SHAPE "pathSeg" "poly":"drawing" bBox=((148.02 95.845) (148.345 95.995)) net="vin-" w=0.15 b=(148.095 95.92) e=(148.27 95.92)
+SHAPE "rect" "met1":"drawing" bBox=((151.9 116.0) (153.8 117.0)) net="vdd" 
+SHAPE "rect" "met1":"drawing" bBox=((97.45 30.3) (97.68 30.68)) net="z" 
+SHAPE "rect" "met1":"drawing" bBox=((172.75 128.6) (173.25 131.5)) net="vdd" 
+SHAPE "rect" "met1":"drawing" bBox=((164.75 128.6) (165.25 131.5)) net="vdd" 
+SHAPE "rect" "met1":"drawing" bBox=((149.75 128.6) (150.25 131.5)) net="vdd" 
+SHAPE "rect" "met1":"drawing" bBox=((134.75 128.6) (135.25 131.5)) net="vdd" 
+SHAPE "rect" "met1":"drawing" bBox=((119.75 128.6) (120.25 131.5)) net="vdd" 
+SHAPE "rect" "met1":"drawing" bBox=((104.75 128.6) (105.25 131.5)) net="vdd" 
+SHAPE "rect" "met1":"drawing" bBox=((104.21 95.755) (104.365 96.525)) net="i1" 
+SHAPE "rect" "nwell":"drawing" bBox=((41.815 92.885) (176.865 132.305)) net="vdd" 
+SHAPE "rect" "tap":"drawing" bBox=((43.75 127.805) (174.8 129.805)) net="vdd" 
+SHAPE "rect" "nsdm":"drawing" bBox=((43.25 127.305) (175.3 130.305)) net=nil 
+SHAPE "rect" "met3":"drawing" bBox=((24.95 59.415) (48.215 59.815)) net="net21" 
+SHAPE "rect" "met3":"drawing" bBox=((31.66 79.8) (63.61 80.2)) net="net12" 
+SHAPE "rect" "met3":"drawing" bBox=((11.44 73.505) (116.425 73.91)) net="net8" 
+SHAPE "rect" "met3":"drawing" bBox=((22.025 64.365) (121.645 64.805)) net="vin+" 
+SHAPE "polygon" "met3":"drawing" bBox=((33.67 91.2) (168.715 92.335)) net="net3" pts=((168.715 92.335) (66.8 92.335) (66.8 91.6) (64.1 91.6) (64.1 92.335) (33.67 92.335) (33.67 91.935) (63.7 91.935) (63.7 91.2) (67.2 91.2) (67.2 91.935) (168.715 91.935))
+SHAPE "pathSeg" "met1":"drawing" bBox=((167.84 95.71) (168.54 95.85)) net="z" w=0.14 b=(167.91 95.78) e=(168.47 95.78)
+SHAPE "pathSeg" "met2":"drawing" bBox=((106.995 95.12) (107.135 95.745)) net="net11" w=0.14 b=(107.065 95.19) e=(107.065 95.675)
+SHAPE "pathSeg" "met3":"drawing" bBox=((105.96 95.04) (107.215 95.34)) net="net11" w=0.3 b=(106.125 95.19) e=(107.065 95.19)
+SHAPE "pathSeg" "met1":"drawing" bBox=((116.53 95.25) (116.67 96.03)) net="net12" w=0.14 b=(116.6 95.96) e=(116.6 95.32)
+SHAPE "pathSeg" "met1":"drawing" bBox=((116.53 95.25) (117.11 95.39)) net="net12" w=0.14 b=(116.6 95.32) e=(117.04 95.32)
+SHAPE "pathSeg" "met1":"drawing" bBox=((116.97 95.25) (117.11 96.05)) net="net12" w=0.14 b=(117.04 95.32) e=(117.04 95.98)
+SHAPE "pathSeg" "li1":"drawing" bBox=((121.365 94.1) (121.535 96.105)) net="vin+" w=0.17 b=(121.45 96.02) e=(121.45 94.215)
+SHAPE "pathSeg" "met1":"drawing" bBox=((127.525 95.39) (127.665 96.05)) net="i2" w=0.14 b=(127.595 95.46) e=(127.595 95.98)
+SHAPE "pathSeg" "met1":"drawing" bBox=((127.395 95.39) (127.665 95.53)) net="i2" w=0.14 b=(127.465 95.46) e=(127.595 95.46)
+SHAPE "pathSeg" "met1":"drawing" bBox=((127.395 95.39) (127.535 96.05)) net="i2" w=0.14 b=(127.465 95.98) e=(127.465 95.46)
+SHAPE "pathSeg" "met1":"drawing" bBox=((126.385 95.735) (126.525 96.05)) net="i2" w=0.14 b=(126.455 95.805) e=(126.455 95.98)
+SHAPE "pathSeg" "met1":"drawing" bBox=((126.385 95.735) (126.73 95.875)) net="i2" w=0.14 b=(126.66 95.805) e=(126.455 95.805)
+SHAPE "pathSeg" "met1":"drawing" bBox=((158.545 95.67) (158.685 96.035)) net="vin-" w=0.14 b=(158.615 95.74) e=(158.615 95.965)
+SHAPE "pathSeg" "met1":"drawing" bBox=((158.37 95.67) (158.685 95.81)) net="vin-" w=0.14 b=(158.44 95.74) e=(158.615 95.74)
+SHAPE "pathSeg" "met2":"drawing" bBox=((157.455 95.805) (158.145 95.945)) net="vin-" w=0.14 b=(157.585 95.875) e=(158.075 95.875)
+SHAPE "pathSeg" "met1":"drawing" bBox=((148.53 95.21) (148.67 95.875)) net="vin-" w=0.14 b=(148.6 95.805) e=(148.6 95.28)
+SHAPE "pathSeg" "met1":"drawing" bBox=((148.32 95.735) (148.67 95.875)) net="vin-" w=0.14 b=(148.39 95.805) e=(148.6 95.805)
+SHAPE "pathSeg" "met1":"drawing" bBox=((146.87 95.735) (147.01 96.03)) net="vin-" w=0.14 b=(146.94 95.805) e=(146.94 95.96)
+SHAPE "pathSeg" "met1":"drawing" bBox=((146.87 95.735) (147.435 95.875)) net="vin-" w=0.14 b=(147.365 95.805) e=(146.94 95.805)
+SHAPE "pathSeg" "met1":"drawing" bBox=((142.905 95.89) (143.045 96.15)) net="vin-" w=0.14 b=(142.975 95.96) e=(142.975 96.08)
+SHAPE "pathSeg" "met1":"drawing" bBox=((142.905 95.89) (143.375 96.03)) net="vin-" w=0.14 b=(143.305 95.96) e=(142.975 95.96)
+SHAPE "pathSeg" "met1":"drawing" bBox=((173.385 95.71) (173.96 95.85)) net="z" w=0.14 b=(173.455 95.78) e=(173.89 95.78)
+SHAPE "pathSeg" "met1":"drawing" bBox=((126.46 29.07) (126.6 29.7)) net="x" w=0.14 b=(126.53 29.14) e=(126.53 29.63)
+SHAPE "pathSeg" "met1":"drawing" bBox=((87.625 34.015) (87.765 34.28)) net="x" w=0.14 b=(87.695 34.085) e=(87.695 34.21)
+SHAPE "pathSeg" "met1":"drawing" bBox=((86.97 34.15) (87.11 34.425)) net="x" w=0.14 b=(87.04 34.22) e=(87.04 34.355)
+SHAPE "pathSeg" "met1":"drawing" bBox=((86.165 34.14) (86.305 34.635)) net="x" w=0.14 b=(86.235 34.21) e=(86.235 34.565)
+SHAPE "pathSeg" "met1":"drawing" bBox=((136.695 31.375) (136.835 31.885)) net="vcn" w=0.14 b=(136.765 31.815) e=(136.765 31.445)
+SHAPE "pathSeg" "met1":"drawing" bBox=((168.4 95.8) (168.54 95.96)) net="z" w=0.14 b=(168.47 95.89) e=(168.47 95.87)
+SHAPE "pathSeg" "met1":"drawing" bBox=((86.97 34.285) (87.11 34.635)) net="x" w=0.14 b=(87.04 34.565) e=(87.04 34.355)
+SHAPE "pathSeg" "met1":"drawing" bBox=((86.97 33.99) (87.11 34.425)) net="x" w=0.14 b=(87.04 34.06) e=(87.04 34.355)
+SHAPE "pathSeg" "met1":"drawing" bBox=((87.625 34.14) (87.765 34.635)) net="x" w=0.14 b=(87.695 34.21) e=(87.695 34.565)
+SHAPE "rect" "met1":"drawing" bBox=((105.985 126.16) (107.26 130.585)) net="vdd" 
+SHAPE "pathSeg" "met1":"drawing" bBox=((94.195 95.76) (94.335 95.87)) net="i1" w=0.14 b=(94.265 95.76) e=(94.265 95.8)
+SHAPE "pathSeg" "met3":"drawing" bBox=((65.995 92.94) (66.295 94.2)) net="net21" w=0.3 b=(66.145 94.05) e=(66.145 93.105)
+SHAPE "pathSeg" "met2":"drawing" bBox=((64.64 93.93) (64.78 94.255)) net="net21" w=0.14 b=(64.71 94.0) e=(64.71 94.185)
+SHAPE "pathSeg" "met2":"drawing" bBox=((64.64 94.115) (64.78 96.03)) net="net21" w=0.14 b=(64.71 94.185) e=(64.71 95.96)
+SHAPE "pathSeg" "met1":"drawing" bBox=((69.915 25.34) (70.395 25.48)) net="net6" w=0.14 b=(69.985 25.41) e=(70.265 25.41)
+SHAPE "pathSeg" "met1":"drawing" bBox=((86.97 34.495) (87.765 34.635)) net="x" w=0.14 b=(87.695 34.565) e=(87.04 34.565)
+SHAPE "pathSeg" "met1":"drawing" bBox=((85.385 34.22) (85.525 34.635)) net="x" w=0.14 b=(85.455 34.565) e=(85.455 34.29)
+SHAPE "pathSeg" "met1":"drawing" bBox=((85.385 34.495) (86.305 34.635)) net="x" w=0.14 b=(86.235 34.565) e=(85.455 34.565)
+SHAPE "pathSeg" "met1":"drawing" bBox=((168.395 95.82) (168.54 95.96)) net="z" w=0.14 b=(168.465 95.89) e=(168.47 95.89)
+SHAPE "pathSeg" "met1":"drawing" bBox=((86.165 33.99) (86.305 34.28)) net="x" w=0.14 b=(86.235 34.06) e=(86.235 34.21)
+SHAPE "pathSeg" "met1":"drawing" bBox=((86.165 34.495) (87.11 34.635)) net="x" w=0.14 b=(86.235 34.565) e=(87.04 34.565)
+SHAPE "pathSeg" "met1":"drawing" bBox=((65.415 20.175) (65.555 20.36)) net="net2" w=0.14 b=(65.485 20.29) e=(65.485 20.245)
+SHAPE "pathSeg" "met1":"drawing" bBox=((65.415 20.22) (65.985 20.36)) net="net2" w=0.14 b=(65.915 20.29) e=(65.485 20.29)
+SHAPE "pathSeg" "met1":"drawing" bBox=((61.935 20.245) (62.075 20.54)) net="net2" w=0.14 b=(62.005 20.47) e=(62.005 20.315)
+SHAPE "pathSeg" "met1":"drawing" bBox=((61.46 20.4) (62.075 20.54)) net="net2" w=0.14 b=(61.53 20.47) e=(62.005 20.47)
+SHAPE "pathSeg" "met1":"drawing" bBox=((168.4 95.71) (173.525 95.85)) net="z" w=0.14 b=(168.47 95.78) e=(173.455 95.78)
+SHAPE "pathSeg" "met1":"drawing" bBox=((49.945 95.735) (50.085 95.995)) net="net5" w=0.14 b=(50.015 95.805) e=(50.015 95.925)
+SHAPE "pathSeg" "met1":"drawing" bBox=((49.77 95.735) (50.085 95.875)) net="net5" w=0.14 b=(49.84 95.805) e=(50.015 95.805)
+SHAPE "pathSeg" "poly":"drawing" bBox=((131.17 31.3) (131.38 31.45)) net="vcn" w=0.15 b=(131.245 31.375) e=(131.305 31.375)
+SHAPE "pathSeg" "poly":"drawing" bBox=((131.17 31.225) (131.32 31.45)) net="vcn" w=0.15 b=(131.245 31.3) e=(131.245 31.375)
+SHAPE "rect" "met1":"drawing" bBox=((58.365 106.22) (58.865 131.185)) net="vdd" 
+SHAPE "rect" "met1":"drawing" bBox=((49.59 106.215) (50.075 131.025)) net="vdd" 
+SHAPE "rect" "urpm":"drawing" bBox=((188.29 41.24) (189.68 66.28)) net=nil 
+SHAPE "rect" "rpm":"drawing" bBox=((188.29 41.24) (189.68 66.28)) net=nil 
+SHAPE "rect" "npc":"drawing" bBox=((188.545 41.34) (189.425 66.18)) net="z" 
+SHAPE "rect" "psdm":"drawing" bBox=((188.53 41.33) (189.44 66.19)) net=nil 
+SHAPE "rect" "licon1":"drawing" bBox=((188.89 63.98) (189.08 65.98)) net="y" 
+SHAPE "rect" "licon1":"drawing" bBox=((188.89 41.64) (189.08 43.64)) net="z" 
+SHAPE "rect" "li1":"drawing" bBox=((188.54 63.66) (189.43 66.08)) net="y" 
+SHAPE "rect" "li1":"drawing" bBox=((188.54 41.54) (189.43 43.96)) net="z" 
+SHAPE "rect" "poly":"res" bBox=((188.64 43.96) (189.33 63.66)) net=nil 
+SHAPE "rect" "poly":"drawing" bBox=((188.64 41.44) (189.33 66.18)) net=nil 
+SHAPE "rect" "rpm":"drawing" bBox=((188.235 12.7) (189.705 37.74)) net=nil 
+SHAPE "rect" "npc":"drawing" bBox=((188.545 12.8) (189.425 37.64)) net="z" 
+SHAPE "rect" "psdm":"drawing" bBox=((188.53 12.79) (189.44 37.65)) net=nil 
+SHAPE "rect" "licon1":"drawing" bBox=((188.89 35.44) (189.08 37.44)) net="z" 
+SHAPE "rect" "licon1":"drawing" bBox=((188.89 13.1) (189.08 15.1)) net="x" 
+SHAPE "rect" "li1":"drawing" bBox=((188.54 35.12) (189.43 37.54)) net="z" 
+SHAPE "rect" "li1":"drawing" bBox=((188.54 13.0) (189.43 15.42)) net="x" 
+SHAPE "rect" "poly":"res" bBox=((188.64 15.42) (189.33 35.12)) net=nil 
+SHAPE "rect" "poly":"drawing" bBox=((188.64 12.9) (189.33 37.64)) net=nil 
+SHAPE "rect" "met1":"drawing" bBox=((69.915 25.25) (70.155 25.54)) net="net6" 
+SHAPE "rect" "poly":"drawing" bBox=((69.905 25.26) (70.165 25.51)) net="net6" 
+SHAPE "rect" "met1":"drawing" bBox=((106.945 95.675) (107.185 95.965)) net="net11" 
+SHAPE "rect" "poly":"drawing" bBox=((106.935 95.705) (107.195 95.955)) net="net11" 
+SHAPE "rect" "met1":"drawing" bBox=((111.79 95.735) (112.03 96.015)) net="net12" 
+SHAPE "rect" "poly":"drawing" bBox=((111.78 95.765) (112.04 96.015)) net="net12" 
+SHAPE "rect" "met1":"drawing" bBox=((111.06 95.735) (111.3 96.03)) net="net12" 
+SHAPE "rect" "poly":"drawing" bBox=((111.05 95.765) (111.31 96.015)) net="net12" 
+SHAPE "rect" "met1":"drawing" bBox=((121.33 95.735) (121.57 96.055)) net="vin+" 
+SHAPE "rect" "poly":"drawing" bBox=((121.32 95.765) (121.58 96.015)) net="vin+" 
+SHAPE "rect" "met1":"drawing" bBox=((126.49 95.735) (126.73 96.015)) net="i2" 
+SHAPE "rect" "poly":"drawing" bBox=((126.48 95.765) (126.74 96.015)) net="i2" 
+SHAPE "rect" "met1":"drawing" bBox=((127.3 95.735) (127.54 96.02)) net="i2" 
+SHAPE "rect" "poly":"drawing" bBox=((127.29 95.765) (127.55 96.015)) net="i2" 
+SHAPE "rect" "met1":"drawing" bBox=((131.715 95.735) (131.955 96.005)) net="vin+" 
+SHAPE "rect" "poly":"drawing" bBox=((131.705 95.765) (131.965 96.015)) net="vin+" 
+SHAPE "rect" "met1":"drawing" bBox=((132.435 95.735) (132.675 96.005)) net="vin+" 
+SHAPE "rect" "poly":"drawing" bBox=((132.425 95.765) (132.685 96.015)) net="vin+" 
+SHAPE "rect" "met1":"drawing" bBox=((136.83 95.735) (137.07 95.99)) net="vin+" 
+SHAPE "rect" "poly":"drawing" bBox=((136.82 95.765) (137.08 96.015)) net="vin+" 
+SHAPE "rect" "met1":"drawing" bBox=((137.65 95.735) (137.89 95.99)) net="vin+" 
+SHAPE "rect" "poly":"drawing" bBox=((137.64 95.765) (137.9 96.015)) net="vin+" 
+SHAPE "rect" "met1":"drawing" bBox=((86.07 34.02) (86.31 34.29)) net="x" 
+SHAPE "rect" "poly":"drawing" bBox=((86.06 33.995) (86.32 34.26)) net="x" 
+SHAPE "rect" "met1":"drawing" bBox=((61.46 20.25) (61.7 20.54)) net="net2" 
+SHAPE "rect" "poly":"drawing" bBox=((61.45 20.245) (61.71 20.51)) net="net2" 
+SHAPE "rect" "met1":"drawing" bBox=((65.745 20.22) (65.985 20.54)) net="net2" 
+SHAPE "rect" "poly":"drawing" bBox=((65.735 20.245) (65.995 20.51)) net="net2" 
+SHAPE "rect" "met1":"drawing" bBox=((79.43 34.0) (79.67 34.29)) net="y" 
+SHAPE "rect" "poly":"drawing" bBox=((79.42 33.995) (79.68 34.26)) net="y" 
+SHAPE "rect" "met1":"drawing" bBox=((78.7 33.995) (78.94 34.29)) net="y" 
+SHAPE "rect" "poly":"drawing" bBox=((78.69 33.995) (78.95 34.26)) net="y" 
+SHAPE "rect" "met1":"drawing" bBox=((80.985 34.0) (81.225 34.29)) net="y" 
+SHAPE "rect" "poly":"drawing" bBox=((80.975 33.995) (81.235 34.26)) net="y" 
+SHAPE "rect" "met1":"drawing" bBox=((80.215 33.985) (80.455 34.29)) net="y" 
+SHAPE "rect" "poly":"drawing" bBox=((80.205 33.995) (80.465 34.26)) net="y" 
+SHAPE "rect" "met1":"drawing" bBox=((49.67 95.735) (49.91 96.035)) net="net5" 
+SHAPE "rect" "poly":"drawing" bBox=((49.66 95.765) (49.92 96.03)) net="net5" 
+SHAPE "rect" "met1":"drawing" bBox=((106.145 95.675) (106.385 95.965)) net="net11" 
+SHAPE "rect" "poly":"drawing" bBox=((106.135 95.705) (106.395 95.97)) net="net11" 
+SHAPE "rect" "met1":"drawing" bBox=((58.495 95.735) (58.735 96.035)) net="vcn" 
+SHAPE "rect" "poly":"drawing" bBox=((58.485 95.765) (58.745 96.03)) net="vcn" 
+SHAPE "rect" "met1":"drawing" bBox=((142.085 95.735) (142.325 96.015)) net="vin-" 
+SHAPE "rect" "poly":"drawing" bBox=((142.075 95.765) (142.335 96.03)) net="vin-" 
+SHAPE "rect" "met1":"drawing" bBox=((126.01 31.285) (126.25 31.54)) net="vcn" 
+SHAPE "rect" "poly":"drawing" bBox=((126.0 31.245) (126.26 31.51)) net="vcn" 
+SHAPE "rect" "met1":"drawing" bBox=((126.845 31.28) (127.085 31.54)) net="vcn" 
+SHAPE "rect" "poly":"drawing" bBox=((126.835 31.245) (127.095 31.51)) net="vcn" 
+SHAPE "rect" "met1":"drawing" bBox=((131.13 31.295) (131.37 31.54)) net="vcn" 
+SHAPE "rect" "poly":"drawing" bBox=((131.12 31.245) (131.38 31.51)) net="vcn" 
+SHAPE "rect" "met1":"drawing" bBox=((131.875 31.28) (132.115 31.54)) net="vcn" 
+SHAPE "rect" "poly":"drawing" bBox=((131.865 31.245) (132.125 31.51)) net="vcn" 
+SHAPE "rect" "met1":"drawing" bBox=((136.27 31.3) (136.51 31.54)) net="vcn" 
+SHAPE "rect" "poly":"drawing" bBox=((136.26 31.245) (136.52 31.51)) net="vcn" 
+SHAPE "rect" "met1":"drawing" bBox=((137.03 31.31) (137.27 31.54)) net="vcn" 
+SHAPE "rect" "poly":"drawing" bBox=((137.02 31.245) (137.28 31.51)) net="vcn" 
+SHAPE "rect" "met1":"drawing" bBox=((167.835 95.735) (168.075 96.025)) net="z" 
+SHAPE "rect" "poly":"drawing" bBox=((167.825 95.765) (168.085 96.03)) net="z" 
+SHAPE "rect" "met1":"drawing" bBox=((111.56 35.255) (111.8 35.54)) net="x" 
+SHAPE "rect" "poly":"drawing" bBox=((111.55 35.245) (111.81 35.51)) net="x" 
+SHAPE "rect" "met1":"drawing" bBox=((85.29 34.05) (85.53 34.29)) net="x" 
+SHAPE "rect" "poly":"drawing" bBox=((85.28 33.995) (85.54 34.26)) net="x" 
+SHAPE "rect" "met1":"drawing" bBox=((86.875 34.015) (87.115 34.29)) net="x" 
+SHAPE "rect" "poly":"drawing" bBox=((86.865 33.995) (87.125 34.26)) net="x" 
+SHAPE "rect" "met1":"drawing" bBox=((87.62 34.015) (87.86 34.29)) net="x" 
+SHAPE "rect" "poly":"drawing" bBox=((87.61 33.995) (87.87 34.26)) net="x" 
+SHAPE "rect" "met1":"drawing" bBox=((54.125 95.735) (54.365 96.03)) net="net11" 
+SHAPE "rect" "poly":"drawing" bBox=((54.115 95.765) (54.375 96.03)) net="net11" 
+SHAPE "rect" "met1":"drawing" bBox=((62.9 95.735) (63.14 96.005)) net="net21" 
+SHAPE "rect" "met1":"drawing" bBox=((147.195 95.735) (147.435 96.005)) net="vin-" 
+SHAPE "rect" "poly":"drawing" bBox=((147.185 95.765) (147.445 96.03)) net="vin-" 
+SHAPE "rect" "met1":"drawing" bBox=((148.15 95.735) (148.39 96.0)) net="vin-" 
+SHAPE "rect" "poly":"drawing" bBox=((148.14 95.765) (148.4 96.03)) net="vin-" 
+SHAPE "rect" "met1":"drawing" bBox=((157.515 95.735) (157.755 96.0)) net="vin-" 
+SHAPE "rect" "poly":"drawing" bBox=((157.505 95.765) (157.765 96.03)) net="vin-" 
+SHAPE "rect" "met1":"drawing" bBox=((158.37 95.735) (158.61 96.0)) net="vin-" 
+SHAPE "rect" "poly":"drawing" bBox=((158.36 95.765) (158.62 96.03)) net="vin-" 
+SHAPE "rect" "met1":"drawing" bBox=((75.285 95.715) (94.42 96.02)) net="i1" 
+SHAPE "rect" "met1":"drawing" bBox=((142.805 95.735) (143.045 96.08)) net="vin-" 
+SHAPE "rect" "poly":"drawing" bBox=((142.795 95.765) (143.055 96.03)) net="vin-" 
+SHAPE "pathSeg" "met2":"drawing" bBox=((12.29 30.905) (12.43 33.465)) net="vcp" w=0.14 b=(12.36 33.395) e=(12.36 31.065)
+SHAPE "pathSeg" "met1":"drawing" bBox=((85.295 33.61) (85.435 34.06)) net="x" w=0.14 b=(85.365 33.99) e=(85.365 33.68)
+SHAPE "pathSeg" "met1":"drawing" bBox=((78.425 33.61) (85.435 33.75)) net="x" w=0.14 b=(85.365 33.68) e=(78.495 33.68)
+SHAPE "pathSeg" "met1":"drawing" bBox=((78.425 33.61) (78.565 33.835)) net="x" w=0.14 b=(78.495 33.68) e=(78.495 33.765)
+SHAPE "pathSeg" "met1":"drawing" bBox=((12.54 33.695) (78.565 33.835)) net="x" w=0.14 b=(78.495 33.765) e=(12.7 33.765)
+SHAPE "pathSeg" "met2":"drawing" bBox=((12.63 33.325) (12.77 33.925)) net="x" w=0.14 b=(12.7 33.765) e=(12.7 33.395)
+SHAPE "pathSeg" "met2":"drawing" bBox=((12.29 33.325) (12.77 33.465)) net="x" w=0.14 b=(12.7 33.395) e=(12.36 33.395)
+SHAPE "pathSeg" "met2":"drawing" bBox=((12.29 33.325) (12.43 61.42)) net="x" w=0.14 b=(12.36 61.235) e=(12.36 33.395)
+SHAPE "pathSeg" "met1":"drawing" bBox=((107.285 23.08) (121.6 23.22)) net="y" w=0.14 b=(107.355 23.15) e=(121.455 23.15)
+SHAPE "pathSeg" "met1":"drawing" bBox=((82.23 23.08) (107.425 23.22)) net="y" w=0.14 b=(82.3 23.15) e=(107.355 23.15)
+SHAPE "pathSeg" "met2":"drawing" bBox=((66.075 92.92) (66.215 94.255)) net="net21" w=0.14 b=(66.145 94.185) e=(66.145 93.105)
+SHAPE "pathSeg" "met2":"drawing" bBox=((62.97 95.705) (63.11 97.405)) net="net21" w=0.14 b=(63.04 95.775) e=(63.04 97.335)
+SHAPE "pathSeg" "met2":"drawing" bBox=((62.97 97.265) (64.78 97.405)) net="net21" w=0.14 b=(63.04 97.335) e=(64.71 97.335)
+SHAPE "pathSeg" "met2":"drawing" bBox=((64.64 95.89) (64.78 97.405)) net="net21" w=0.14 b=(64.71 97.335) e=(64.71 95.96)
+SHAPE "rect" "met3":"drawing" bBox=((31.9 93.01) (34.185 93.335)) net="net3" 
+SHAPE "rect" "met2":"drawing" bBox=((33.695 91.935) (34.19 93.335)) net="net3" 
+SHAPE "pathSeg" "met2":"drawing" bBox=((66.075 94.115) (66.215 96.03)) net="net21" w=0.14 b=(66.145 95.96) e=(66.145 94.185)
+SHAPE "pathSeg" "met1":"drawing" bBox=((104.21 96.385) (121.93 96.525)) net="i1" w=0.14 b=(121.86 96.455) e=(104.28 96.455)
+SHAPE "pathSeg" "met1":"drawing" bBox=((121.79 96.385) (136.625 96.525)) net="i1" w=0.14 b=(136.555 96.455) e=(121.86 96.455)
+SHAPE "pathSeg" "met1":"drawing" bBox=((27.325 30.995) (90.135 31.135)) net="vcp" w=0.14 b=(27.395 31.065) e=(90.065 31.065)
+SHAPE "pathSeg" "met1":"drawing" bBox=((27.325 30.995) (27.465 32.18)) net="vcp" w=0.14 b=(27.395 31.065) e=(27.395 32.11)
+SHAPE "pathSeg" "met1":"drawing" bBox=((27.325 29.4) (27.465 31.135)) net="vcp" w=0.14 b=(27.395 29.47) e=(27.395 31.065)
+SHAPE "pathSeg" "met1":"drawing" bBox=((12.2 30.995) (27.465 31.135)) net="vcp" w=0.14 b=(12.36 31.065) e=(27.395 31.065)

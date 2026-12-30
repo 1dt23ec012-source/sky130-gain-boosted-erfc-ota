@@ -1,0 +1,76 @@
+************************************************************************
+* auCdl Netlist:
+* 
+* Library Name:  erfc
+* Top Cell Name: erfc
+* View Name:     schematic
+* Netlisted on:  Oct 28 12:33:53 2026
+************************************************************************
+
+*.BIPOLAR
+*.RESI = 2000 
+*.RESVAL
+*.CAPVAL
+*.DIOPERI
+*.DIOAREA
+*.EQUATION
+*.SCALE METER
+*.MEGA
+.PARAM
+
+*.GLOBAL gnd!
+
+*.PIN gnd!
+
+************************************************************************
+* Library Name: erfc
+* Cell Name:    erfc
+* View Name:    schematic
+************************************************************************
+
+.SUBCKT erfc gnd vcn vcp vdd vin+ vin- vout
+*.PININFO gnd:I vcn:I vcp:I vdd:I vin+:I vin-:I vout:O
+MNM21 net9 net54 gnd gnd nfet_01v8 W=75u L=500n M=1
+MNM19 net7 net2 gnd gnd nfet_01v8 W=5u L=500n M=1
+MNM18 net4 vcp net47 gnd nfet_01v8 W=10u L=500n M=1
+MNM17 net2 net2 gnd gnd nfet_01v8 W=5u L=500n M=1
+MNM16 net11 net6 net47 gnd nfet_01v8 W=10u L=500n M=1
+MNM15 net5 net26 gnd gnd nfet_01v8 W=75u L=500n M=1
+MNM14 vout net2 net5 gnd nfet_01v8 W=100u L=500n M=1
+MNM13 net49 net54 gnd gnd nfet_01v8 W=20u L=500n M=1
+MNM12 net26 vcn net49 gnd nfet_01v8 W=32u L=500n M=1
+MNM11 net1 z gnd gnd nfet_01v8 W=30u L=500n M=1
+MNM22 net54 vcn net36 gnd nfet_01v8 W=32u L=500n M=1
+MNM8 net36 z gnd gnd nfet_01v8 W=30u L=500n M=1
+MNM7 net54 vcn net28 gnd nfet_01v8 W=32u L=500n M=1
+MNM6 net28 net26 gnd gnd nfet_01v8 W=20u L=500n M=1
+MNM2 net12 net8 net9 gnd nfet_01v8 W=50u L=500n M=1
+MNM0 net26 vcn net1 gnd nfet_01v8 W=32u L=500n M=1
+MPM27 net7 vcn net27 vdd pfet_01v8 W=10u L=500n M=1
+MPM26 net4 net11 vdd vdd pfet_01v8 W=10u L=500n M=1
+MPM25 net2 net5 net27 vdd pfet_01v8 W=10u L=500n M=1
+MPM24 net11 net11 vdd vdd pfet_01v8 W=10u L=500n M=1
+MPM14 net21 vcn vcp vdd pfet_01v8 W=3u L=1u M=1
+MPM19 gnd! net18 net42 vdd pfet_01v8 W=1u L=15u M=1
+MPM18 net20 vin- net69 vdd pfet_01v8 W=40u L=500n M=1
+MPM17 net69 net65 vdd vdd pfet_01v8 W=40u L=500n M=1
+MPM20 net54 vin- net16 vdd pfet_01v8 W=40u L=500n M=1
+MPM21 net5 vin- net16 vdd pfet_01v8 W=40u L=500n M=1
+MPM23 net12 net21 net100 vdd pfet_01v8 W=30u L=500n M=1
+MPM22 net100 net12 vdd vdd pfet_01v8 W=60u L=500n M=1
+MPM6 net26 vin+ net69 vdd pfet_01v8 W=40u L=500n M=1
+MPM5 net9 vin+ net69 vdd pfet_01v8 W=40u L=500n M=1
+MPM4 gnd! net20 net65 vdd pfet_01v8 W=1u L=15u M=1
+MPM3 net6 net12 vdd vdd pfet_01v8 W=60u L=500n M=1
+MPM2 vout net11 net6 vdd pfet_01v8 W=60u L=500n M=1
+MPM1 net16 net42 vdd vdd pfet_01v8 W=40u L=500n M=1
+MPM0 net18 vin+ net16 vdd pfet_01v8 W=40u L=500n M=1
+MPM15 net3 z vcn vdd pfet_01v8 W=3u L=1u M=1
+MPM16 net8 z vcn vdd pfet_01v8 W=3u L=1u M=1
+CC2 net12 net21 100f $[CP]
+CC1 net3 net26 100f $[CP]
+CC0 net8 net54 100f $[CP]
+RR1 z net26 62K $[RP]
+RR0 net54 z 62K $[RP]
+.ENDS
+

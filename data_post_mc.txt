@@ -1,0 +1,8 @@
+=== POST-LAYOUT MONTE CARLO (N=30, Process + Mismatch, tt 1.8V 27C) ===
+Metric               |  Mean (mu) | Std (sigma) |        Min |        Max
+----------------------------------------------------------------------
+IQ (uA)              |        nan |         nan |        nan |        nan
+Vout (V)             |        nan |         nan |        nan |        nan
+Av0 (dB)             |        nan |         nan |        nan |        nan
+GBW (kHz)            |        nan |         nan |        nan |        nan
+PM (deg)             |        nan |         nan |        nan |        nan

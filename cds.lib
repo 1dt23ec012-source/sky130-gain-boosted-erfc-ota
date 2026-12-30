@@ -1,0 +1,5 @@
+DEFINE     analogLib    $CDSHOME/tools/dfII/etc/cdslib/artist/analogLib
+DEFINE     basic        $CDSHOME/tools/dfII/etc/cdslib/basic
+DEFINE sky130_fd_pr_main ./libs/sky130_fd_pr_main
+DEFINE erfc /home/vlsi/sky130_release_0.1.0/erfc
+DEFINE avTech /home/install/ASSURA41_251/tools.lnx86/assura/etc/avtech/avTech

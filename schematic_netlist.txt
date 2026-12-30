@@ -1,0 +1,59 @@
+=================== SCHEMATIC NETLIST: erfc ===================
+TOP-LEVEL PINS (11):
+  vdd(input)  gnd(input)  vin-(input)  vin+(input)  vcp(input)  vcn(input)  vout(output)  i1(input)  i2(input)  i3(input)  i4(input)  
+------------------------------------------------------------------
+INSTANCE   CELL             | CONNECTIONS (PIN=NET)
+------------------------------------------------------------------
+C3         (cap_mim_m3__base) : MINUS=x PLUS=net8 
+C4         (cap_mim_m3__base) : MINUS=y PLUS=net3 
+C5         (cap_mim_m3__base) : MINUS=net21 PLUS=net12 
+NM0        (nfet_01v8     ) : D=y B=gnd G=vcn S=net1 
+NM11       (nfet_01v8     ) : D=net1 B=gnd G=z S=gnd 
+NM12       (nfet_01v8     ) : D=y B=gnd G=vcn S=net49 
+NM13       (nfet_01v8     ) : D=net49 B=gnd G=net54 S=gnd 
+NM14       (nfet_01v8     ) : D=vout B=gnd G=net2 S=net5 
+NM15       (nfet_01v8     ) : D=net5 B=gnd G=y S=gnd 
+NM16       (nfet_01v8     ) : D=net11 B=gnd G=net6 S=i3 
+NM17       (nfet_01v8     ) : D=net2 B=gnd G=net2 S=gnd 
+NM18       (nfet_01v8     ) : D=net4 B=gnd G=vcp S=i3 
+NM19       (nfet_01v8     ) : D=net7 B=gnd G=net2 S=gnd 
+NM2        (nfet_01v8     ) : D=net12 B=gnd G=net8 S=net9 
+NM21       (nfet_01v8     ) : D=net9 B=gnd G=x S=gnd 
+NM22       (nfet_01v8     ) : D=x B=gnd G=vcn S=net36 
+NM6        (nfet_01v8     ) : D=net28 B=gnd G=net26 S=gnd 
+NM7        (nfet_01v8     ) : D=x B=gnd G=vcn S=net28 
+NM8        (nfet_01v8     ) : D=net36 B=gnd G=z S=gnd 
+PIN0       (ipin          ) : 
+PIN1       (ipin          ) : 
+PIN18      (ipin          ) : 
+PIN2       (ipin          ) : 
+PIN20      (ipin          ) : 
+PIN21      (ipin          ) : 
+PIN22      (ipin          ) : 
+PIN23      (ipin          ) : 
+PIN3       (ipin          ) : 
+PIN4       (ipin          ) : 
+PIN6       (opin          ) : 
+PM0        (pfet_01v8     ) : D=i1 B=vdd G=vin+ S=net16 
+PM1        (pfet_01v8     ) : D=net16 B=vdd G=i2 S=vdd 
+PM14       (pfet_01v8     ) : D=net21 B=vdd G=vcn S=vcp 
+PM15       (pfet_01v8     ) : D=net3 B=vdd G=z S=vcn 
+PM16       (pfet_01v8     ) : D=net8 B=vdd G=z S=vcn 
+PM17       (pfet_01v8     ) : D=net69 B=vdd G=i2 S=vdd 
+PM18       (pfet_01v8     ) : D=i1 B=vdd G=vin- S=net69 
+PM19       (pfet_01v8     ) : D=gnd B=vdd G=i1 S=i2 
+PM2        (pfet_01v8     ) : D=vout B=vdd G=net11 S=net6 
+PM20       (pfet_01v8     ) : D=x B=vdd G=vin- S=net16 
+PM21       (pfet_01v8     ) : D=net5 B=vdd G=vin- S=net16 
+PM22       (pfet_01v8     ) : D=net100 B=vdd G=net12 S=vdd 
+PM23       (pfet_01v8     ) : D=net12 B=vdd G=net21 S=net100 
+PM24       (pfet_01v8     ) : D=net11 B=vdd G=net11 S=vdd 
+PM25       (pfet_01v8     ) : D=net2 B=vdd G=net5 S=i4 
+PM26       (pfet_01v8     ) : D=net4 B=vdd G=net11 S=vdd 
+PM27       (pfet_01v8     ) : D=net7 B=vdd G=vcn S=i4 
+PM3        (pfet_01v8     ) : D=net6 B=vdd G=net12 S=vdd 
+PM4        (pfet_01v8     ) : D=gnd B=vdd G=i1 S=i2 
+PM5        (pfet_01v8     ) : D=net9 B=vdd G=vin+ S=net69 
+PM6        (pfet_01v8     ) : D=y B=vdd G=vin+ S=net69 
+R2         (res_xhigh_po_0p69) : B=gnd MINUS=x PLUS=z 
+R4         (res_xhigh_po_0p69) : B=gnd MINUS=z PLUS=y 
